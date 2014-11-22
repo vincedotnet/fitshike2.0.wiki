@@ -3,41 +3,39 @@
 
 ### 请求url： ###
 
-`/auth/checkform/action/email?data=365@88.com`
+`/auth/emailuniq?email=365@88.com`
 
 ### 返回值： ###
 ```
-{"code":0,"data":{},"cmd":[]}
-0:成功
-1:失败 提示用户邮箱已被注册
+result = int
+  1:是唯一
+  0:不是唯一 （提示用户邮箱已被注册）
 ```
 
 ## 1.2 验证用户名唯一性 ##
 ### 请求url： ###
-`/auth/checkform/action/username?data=zhyphp`
+`/auth/nameuniq?name=zhyphp`
 
 ### 返回值： ###
 ```
-{"code":0,"data":{},"cmd":[]}
-0:成功
-1:失败 提示用户名已被注册
+result = int
+  1:是唯一
+  0:不是唯一 （提示用户名已被注册）
 ```
 
 ## 1.3 注册提交 ##
 ### 请求url： ###
-`/auth/doRegister`
+`/register/do`
 
 ### 传参： ###
 ```
 POST
-{email:'',username:'',(2-20)password:'****'(6-20)}
+{email:'',name:'',(2-20)pwd:'****'(6-20)}
 ```
 
 ### 返回值： ###
 ```
-{"code":0,"data":{},"cmd":[]}
-0:成功 跳转页面，按cmd返回数据跳转
-1:失败 提示用户注册失败
+无
 ```
 
 ```
