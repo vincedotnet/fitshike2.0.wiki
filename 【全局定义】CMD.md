@@ -2,11 +2,11 @@
 
 ID： 10
 
-DATA： [
+DATA： 
 
             'msg'=>'', //toast message
 
-] 
+
 
 
 ***，路由跳转（redirect）
