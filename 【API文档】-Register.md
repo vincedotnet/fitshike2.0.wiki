@@ -19,7 +19,7 @@ result = int
 
 ## 1.2 验证用户名唯一性 ##
 ### 请求url： ###
-`/auth/nameuniq?name=zhyphp`
+`/auth/nameuniq`
 
 ### 传参： ###
 ```
@@ -39,7 +39,7 @@ result = int
 
 ### 传参： ###
 ```
-POST  {email:'',name:'',(2-20)pwd:'****'(6-20)}
+POST  {email:'', name:'', pwd:'****'}
 ```
 
 ### 返回值： ###
