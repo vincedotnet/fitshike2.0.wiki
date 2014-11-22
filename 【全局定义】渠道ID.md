@@ -1,5 +1,5 @@
 
-`    const SHELL_PC = 'pc';`
+     `const SHELL_PC = 'pc';`
 
     `const SHELL_IPAD = 'ipad';`
 
