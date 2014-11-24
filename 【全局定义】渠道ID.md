@@ -9,7 +9,7 @@
 
 
 
-`_    //Channel  ID= shell_platform_number_`
+`_    //Channel  ID= shell_platform_number`
 
     `const CHAN_PC_ADMIN = self::SHELL_PC . '_fit_001';`
 
