@@ -15,8 +15,24 @@
 
     `const CHAN_PC_GM = self::SHELL_PC . '_fit_002';`
 
-    `const CHAN_PC_FIT = self::SHELL_PC . '_fit_010';`
 
-    `const CHAN_IPAD_FIT = self::SHELL_IPAD . '_fit_010';`
 
-    `const CHAN_IPHONE_FIT = self::SHELL_IPHONE . '_fit_010';`
+============= PC =================
+
+PC admin后台  =  pc_fit_001
+
+PC gm后台  =  pc_fit_002
+
+PC 自渠道  =  pc_fit_010
+
+============= IPAD =================
+
+ipad 自渠道 = ipad_fit_010
+
+============= IPHONE =================
+
+iphone 自渠道 = iphone_fit_010
+
+============= ANDROID =================
+
+android 自渠道 = android_fit_010
