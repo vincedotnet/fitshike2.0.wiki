@@ -12,6 +12,8 @@
 
 > 另外，当前client端的所有cookie必须随请求发送。
 
+> 另外，就在这里给url前面添加上全局变量的domain （h5端不需要）
+
 
 # response
 
@@ -32,6 +34,10 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 
 ======  下面贴出js的通信封装代码供参考 ====
 
+
+
+
+
 `Ang.ajax = function(args){
     args = $.extend({
         success:function(ret, suArgs){},//ret success
@@ -40,7 +46,8 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
         error:function(){},
         options:{}//ajax config
     },args);
-   var options = $.extend({
+
+    var options = $.extend({
         global:true,
         type:"POST",
         url:"",
@@ -51,8 +58,10 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
         },
         failed:function(ret){}
     },args.options);
+
     options.url = Config.domain + options.url; //这里没啥好处，就是客户端演示
     options.data.channel = Fit.Const.CHAN_PC_FIT;
+
     switch(options.dataType){
         case "json":
             options.data.of = 'json';
