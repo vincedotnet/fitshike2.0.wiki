@@ -18,7 +18,7 @@
 SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 
 > 
-`{"code":int,"data":{},"cmd":[]}`
+`{"code":int,"data":{},"cmd":{}}`
 
 > 客户端接收到response后，按照**cmd->code->data**的次序解析
 
