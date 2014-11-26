@@ -12,7 +12,11 @@
 
 ### 返回值： ###
 ```
-intents = {}
+intents = {
+  id:'', 
+  title:'',  
+  coverSmallUrl:'', //封面小图
+}
 lastTargets = {}
 ```
 
