@@ -1,3 +1,6 @@
+一般的client -> server通信，都是client发送一个ajax请求，然后server响应后调用相应的callback函数处理reponse数据。我们需要在此基础上，定义更高一级的协议，按照此协议把通信过程封装起来，每次发送和接收都必须通过封装后的函数执行。
+
+
 # request
 在hTTP请求(GET/POST)的基础上，所有请求必须携带字段
 > 
