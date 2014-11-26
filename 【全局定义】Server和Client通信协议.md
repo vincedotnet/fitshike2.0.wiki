@@ -12,7 +12,7 @@
 
 > 另外，当前client端的所有cookie必须随请求发送。
 
-> 另外，就在这里给url前面添加上全局变量的domain （h5端不需要）
+> 另外，就在这里给url前面添加上全局变量的domain （若是js端则不需要）
 
 
 # response
