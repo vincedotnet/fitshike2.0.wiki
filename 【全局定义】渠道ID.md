@@ -1,20 +1,6 @@
+这里的渠道ID每次对服务器请求（不管是post还是get）都要携带，参数名为 channel
 
-     `const SHELL_PC = 'pc';`
-
-    `const SHELL_IPAD = 'ipad';`
-
-    `const SHELL_IPHONE = 'iphone';`
-
-    `const SHELL_ANDROID = 'android';`
-
-
-
-`_    //Channel  ID= shell_platform_number`
-
-    `const CHAN_PC_ADMIN = self::SHELL_PC . '_fit_001';`
-
-    `const CHAN_PC_GM = self::SHELL_PC . '_fit_002';`
-
+Channel ID的组成规则为： shell_platform_number
 
 
 ============= PC =================
