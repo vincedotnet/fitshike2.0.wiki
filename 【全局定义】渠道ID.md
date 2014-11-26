@@ -1,4 +1,4 @@
-这里的渠道ID每次对服务器请求（不管是post还是get）都要携带，参数名为 channel
+渠道ID，是把当前client的机体、推广渠道这些信息组合成一个ID并通知server的字符串。  每次对服务器请求（不管是post还是get）都要携带，参数名为 channel
 
 Channel ID的组成规则为： shell_platform_number
 
