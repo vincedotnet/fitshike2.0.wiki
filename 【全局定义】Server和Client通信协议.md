@@ -30,6 +30,76 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 > code为0时,表示成功,继续调用callback函数，把整个response传入，并解析data执行后续步骤
 
 
+======  下面贴出js的通信封装代码供参考 ====
 
+`Ang.ajax = function(args){
+    args = $.extend({
+        success:function(ret, suArgs){},//ret success
+        suArgs:{},//success method argrement
+        failed:function(ret, suArgs){},//ret error
+        error:function(){},
+        options:{}//ajax config
+    },args);
 
+    var options = $.extend({
+        global:true,
+        type:"POST",
+        url:"",
+        data:{},
+        dataType:"json",//json,html,xml,text
+        error:function(){},
+        success:function(ret){//required ret
+        },
+        failed:function(ret){}
+    },args.options);
 
+    options.url = Config.domain + options.url; //这里没啥好处，就是客户端演示
+    options.data.channel = Fit.Const.CHAN_PC_FIT;
+
+    switch(options.dataType){
+        case "json":
+            options.data.of = 'json';
+            options.success = function(ret){
+                //TODO,如果平台登陆超时,就需要重新刷新当前页面以便用户重新登陆
+                typeof Cmd === "object" && typeof Cmd.run === "function" && Cmd.run(ret);
+                //Ang.debug(typeof Cmd === "object" && typeof Cmd.run === "function" && Cmd.run(ret));
+                if(ret && ret.code === 0){
+                    try{
+                        //Ang.debug(ret);
+                        args.success.call(this, ret, args.suArgs);
+                    } catch(e) {
+                        Fit.Util.popup({
+                            "content": "哎呀！很抱歉，网页出错了！<br/>"+ e,
+                            "btns": [{
+                                "btnText": "重试",
+                                "btnClass": "btn-confirm"
+                            }],
+                            "callback": function(type){
+                                if(type === 'btn-confirm'){
+                                    window.location.reload();
+                                }
+                            }
+                        });
+                    }
+                }else{
+                    //Ang.tips({ message:"主公！code等于"+ret.code+"了！", css:"f30 fb"});
+                    args.failed.call(this, ret, args.suArgs);
+                }//To determine the validity of ret
+            };
+            break;
+        case "html":
+            options.success=function(ret){
+                args.success.call(this, ret);
+            };
+            break;
+    }
+    options.error = function(XMLHttpRequest, textStatus, errorThrown){
+        Ang.debug("Ajax error",{"XMLHttpRequest":XMLHttpRequest,"textStatus":textStatus,"errorThrown":errorThrown,"errorHandler":args.error});
+        Fit.Util.popup({
+            "content": "网络不给力啊！请尝试刷新一下哟～"
+        });
+        args.error.call(this,XMLHttpRequest, textStatus, errorThrown);
+    };
+    options.url && $.ajax(options);
+    return true;
+};`
