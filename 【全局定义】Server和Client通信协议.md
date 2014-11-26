@@ -40,8 +40,7 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
         error:function(){},
         options:{}//ajax config
     },args);
-
-    var options = $.extend({
+   var options = $.extend({
         global:true,
         type:"POST",
         url:"",
@@ -52,10 +51,8 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
         },
         failed:function(ret){}
     },args.options);
-
     options.url = Config.domain + options.url; //这里没啥好处，就是客户端演示
     options.data.channel = Fit.Const.CHAN_PC_FIT;
-
     switch(options.dataType){
         case "json":
             options.data.of = 'json';
