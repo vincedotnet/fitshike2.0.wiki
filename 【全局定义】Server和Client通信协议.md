@@ -18,11 +18,13 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 > 客户端接收到response后，按照**cmd->code->data**的次序解析
 
 > cmd 的解释详见[【全局定义】CMD](https://github.com/vincedotnet/fitshike2.0/wiki/%E3%80%90%E5%85%A8%E5%B1%80%E5%AE%9A%E4%B9%89%E3%80%91CMD)
-cmd为空数组时，继续解析code
+
 
 > 
-code 为0时表示成功继续解析data
-不为0，提示用户“网络错误”
+code不为0，提示用户“网络错误”;
+code为0时,表示成功,继续解析data
+
+
 
 
 
