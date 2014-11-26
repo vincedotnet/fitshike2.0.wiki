@@ -25,10 +25,9 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 > cmd 的解释详见[【全局定义】CMD](https://github.com/vincedotnet/fitshike2.0/wiki/%E3%80%90%E5%85%A8%E5%B1%80%E5%AE%9A%E4%B9%89%E3%80%91CMD)
 
 
-> 
-code不为0，提示用户“网络错误”，不执行callback;
+> code不为0，提示用户“网络错误”，不执行callback;
 
-code为0时,表示成功,继续调用callback函数，把整个response传入，并解析data执行后续步骤
+> code为0时,表示成功,继续调用callback函数，把整个response传入，并解析data执行后续步骤
 
 
 
