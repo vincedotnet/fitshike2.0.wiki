@@ -17,6 +17,10 @@ intents = {
   title:'',  
   coverSmallUrl:'', //封面小图
 }
-lastTargets = {}
+lastTargets = {
+  'height':'173',
+  'weight':'67',
+  ...
+}
 ```
 
