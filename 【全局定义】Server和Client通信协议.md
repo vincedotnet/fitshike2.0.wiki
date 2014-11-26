@@ -26,7 +26,8 @@ SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 
 
 > 
-code不为0，提示用户“网络错误”;
+code不为0，提示用户“网络错误”，不执行callback;
+
 code为0时,表示成功,继续调用callback函数，把整个response传入，并解析data执行后续步骤
 
 
