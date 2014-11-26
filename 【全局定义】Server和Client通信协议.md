@@ -7,6 +7,8 @@
 
 > **of** 字段的含义是客户端需求的数据格式，如果不发送，则SERVER会默认返回请求路径的view(html格式)
 
+> 另外，当前client端的所有cookie必须随请求发送。
+
 
 # response
 
