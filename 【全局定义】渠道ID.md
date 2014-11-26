@@ -4,6 +4,8 @@ Channel ID的组成规则为： shell_platform_number
 
 例子：安卓自渠道，请求server时候须携带参数  channel=android_fit_010
 
+=====================
+
 
 ============= PC =================
 
