@@ -1,3 +1,7 @@
+CMD的返回约定参见“Server和Client通信协议”。cmd的返回格式为{id1:{data}, id2:{data}, ...} 。比如，某个请求的返回可能是：{code:0, data:{}, cmd:{10:{'msg':'hello world'}, 20:{'route':'user.home', 'params':{}}}}
+
+================  以下为各个CMD子功能定义 =================
+
 ***，普通提示 (toast)
 
 ID： 10
