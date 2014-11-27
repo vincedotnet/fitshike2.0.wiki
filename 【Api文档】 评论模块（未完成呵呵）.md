@@ -1,26 +1,29 @@
-# 1.课程详细页 API #
-## 1.1 course.view 页面 ##
+# 1.评论模块 API (这是插件式模块，能使用于所有可以评论的功能) #
+## 1.1 comment.post 提交评论 ##
 
 ### 特殊说明！ ###
-client端每两个小时刷新一次页面
+评论模块的起源（课程，教练，目标等），都是取决于birthType, birthId这两个参数。所以，在需要插入评论模块的页面，server都会先返回birthType, birthId这个参数，client只需要在相应的api中原样回传即可。
 
 ### 请求url： ###
 
-`/course/view`
+`/comment/post`
 
 ### 传参： ###
 ```
-{id:课程id}
+{
+  birthType:'', 
+  birthId:'', 
+  parentId:被你回复的父评论的ID,不是回复则不传 
+  content:评论内容，需要前端限制字数
+}
 ```
 
 ### 返回值： ###
 ```
-course = { //课程信息，其它默认的数据返回可参见user.home Api。
-  ...
-  status:'',   // locked=不可播放的课程； active=可播放的课程
-}
-birthType = false or str //起源类型，如果非false，则需要在开始or继续播放的API中回传server
-birthId = false or str //起源ID，如果非false，则需要在开始or继续播放的API中回传server
-x = false or str //播放时间点，如果非false，则需要在开始or继续播放的API中回传server
-continueTime = false or str //续播的锚点秒数。如果非false，则可以续播，并且续播从此秒数开始。 
+无
+```
+
+### 返回处理： ###
+```
+成功的话（code==0），server不返回值。client自行把该条评论拼装到页面上。
 ```
