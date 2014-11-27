@@ -21,7 +21,7 @@ ID： c20
 DATA： 
 
             'route'=>'', //要跳转的路由名称，路由定义参看“【全局定义】路由”
-            'params'=>[], //在跳转的路由上携带的需要回传给server的uri参数。如['name'=>'xxx', 'email'=>'aaa']
+            'params'=>{}, //在跳转的路由上携带的需要回传给server的uri参数。如{'name'=>'xxx', 'email'=>'aaa'}
 
 备注： 对于移动端app来说，每次跳转到一个页面应该都会向server发出一个与route对应的url请求(可能是跳转前，也可能是跳转后，按client自己定)，来获取渲染该页面所需要的数据（这里的流程与CMD无关）。所以，如果是根据cmd来做路由跳转的，就把cmd里面的params携带到该url请求中去即可。
 
