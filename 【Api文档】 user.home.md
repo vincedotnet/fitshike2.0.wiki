@@ -30,6 +30,7 @@ courses = { //课程列表, 按日期顺序排序
     coverBigUrl:'',  //封面大图的相对路径， /source/image/course/coverBig/jp5469933de7377.jpeg
     place:'',  //场地标识 
     placeName:'',  //场地名称 
+    duration:'', 视频时长，秒为单位
     status:'',   // played=已经过关的课； active=激活的课程； booked=预订的课程
   },
   ...
