@@ -19,16 +19,18 @@ flowFlags= { //本页面有多种状态，显示哪种状态依据flowFlags的�
   showAfter:boolean, //true表示需要显示after大图标，参见 web-home-side.png
 }
 
-courses = { //课程, 按日期顺序排序
+courses = { //课程列表, 按日期顺序排序
   20141112:{
     id:'',
     title:'',   
-    level:'',  //难易度      
+    level:'',  //难易度标识      
     levelName:'',  //难易度名称   
-    instruments:{'taban':'踏板', ...}, //器械 列表    
-    goals:{'keeping':'保持状态', ...},     //目标 列表
+    instruments:{'taban':'踏板', ...}, //器械列表： 标识=》名称    
+    goals:{'keeping':'保持状态', ...},     //目标列表： 标识=》名称
     coverBigUrl:'',  //封面大图的相对路径， /source/image/course/coverBig/jp5469933de7377.jpeg
-    status:'',    
+    place:'',  //场地标识 
+    placeName:'',  //场地名称 
+    status:'',   // played=已经过关的课； active=激活的课程； booked=预订的课程
   },
   ...
 
