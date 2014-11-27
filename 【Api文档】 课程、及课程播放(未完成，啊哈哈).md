@@ -46,6 +46,7 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 ### 返回值： ###
 ```
 events= { //课程交互信息。后续补充
+ ...
 }
 videoUrl= '' //视频相对地址
 playId = '' //本次播放记录ID，在course.playing中回传
