@@ -1,12 +1,22 @@
-CMD的返回约定参见“Server和Client通信协议”。cmd的返回格式为{id1:{data}, id2:{data}, ...} 。比如，某个请求的返回可能是：{code:0, data:{}, cmd:{'c10':{'msg':'hello world'}, 'c20':{'route':'user.home', 'params':{}}}}
+CMD的处理约定参见“Server和Client通信协议”。
+cmd的返回格式为：{id1:{'cList':数组}, id2:{'cData':对象}, ...} 。
+为什么有cList和cData的分别？ 某些子功能是可以循环执行多次的，这些子功能就一定会返回cList。反之，只能执行一次的就一定会返回cData。请根据不同的子功能ID来决定获取cList还是cData。
+例如：某个请求的返回可能是：
+cmd:{
+  'c10':'cList':{
+    [{'msg':'hello world'}, {'msg':'hello world22'}, ...], 
+  },
+
+  'c20':'cData':{'route':'user.home', 'params':{}}
+}
 
 ================  以下为各个CMD子功能定义 =================
 
 ***，普通提示 (toast)
 
-ID： c10
+ID标识： c10
 
-DATA： 
+cList： 
 
             'msg'=>'', //toast message
 
@@ -16,9 +26,9 @@ DATA：
 
 ***，路由跳转（redirect）
 
-ID： c20
+ID标识： c20
 
-DATA： 
+cData： 
 
             'route'=>'', //要跳转的路由名称，路由定义参看“【全局定义】路由”
             'params'=>{}, //可选。在跳转的路由上携带的需要回传给server的uri参数。如{'name'=>'xxx', 'email'=>'aaa'}
