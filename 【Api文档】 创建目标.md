@@ -12,13 +12,13 @@
 
 ### 返回值： ###
 ```
-intents = { //目标列表
+intents : { //目标列表
   id:'', 
   title:'',  
   coverSmallUrl:'', //封面小图
 }
 
-lastTargets = { //最新的身体数据（target），可能为空，如果有则预输入到表单上
+lastTargets : { //最新的身体数据（target），可能为空，如果有则预输入到表单上
   'height':'173', //身体数据的值，就当是字符串，直接粘贴到表单上即可
   'weight':'67',
   ...
