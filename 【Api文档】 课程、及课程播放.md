@@ -15,7 +15,7 @@ client端每两个小时刷新一次页面
 
 ### 返回值： ###
 ```
-course = { //课程信息，其它默认的数据返回可参见user.home Api。
+course : { //课程信息，其它默认的数据返回可参见user.home Api。
   ...
   status:'',   // locked=不可播放的课程； active=可播放的课程
 }
@@ -45,11 +45,11 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 
 ### 返回值： ###
 ```
-events= { //课程交互信息。后续补充
+events: { //课程交互信息。后续补充
  ...
 }
-videoUrl= '' //视频相对地址
-playId = '' //本次播放记录ID，在course.playing中回传
+videoUrl: '' //视频相对地址
+playId : '' //本次播放记录ID，在course.playing中回传
 ```
 
 ## 2.2 course.playing  播放中心跳 ##
