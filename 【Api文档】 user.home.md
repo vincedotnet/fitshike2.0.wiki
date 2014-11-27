@@ -1,5 +1,8 @@
 # 1.user.home API #
-## 1.1 user.home页面 ##
+## 1.1 user.home 页面 ##
+
+### 特殊说明！ ###
+client端每两个小时刷新一次页面
 
 ### 请求url： ###
 
