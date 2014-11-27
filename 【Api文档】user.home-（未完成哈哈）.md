@@ -19,9 +19,11 @@ flowFlags= { //本页面有多种状态，显示哪种状态依据flowFlags的�
   showAfter:boolean, //true表示需要显示after大图标，参见 web-home-side.png
 }
 
-lastTargets = { //最新的身体数据（target），可能为空，如果有则预输入到表单上
-  'height':'173', //身体数据的值，就当是字符串，直接粘贴到表单上即可
-  'weight':'67',
+courses = { //课程, 按日期顺序排序
+  20141112:{
+    id:'',
+    id:'',     
+  },
   ...
 }
 ```
