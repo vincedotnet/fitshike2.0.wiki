@@ -22,8 +22,15 @@ flowFlags= { //本页面有多种状态，显示哪种状态依据flowFlags的�
 courses = { //课程, 按日期顺序排序
   20141112:{
     id:'',
-    id:'',     
+    title:'',   
+    level:'',  //难易度      
+    levelName:'',  //难易度名称   
+    instruments:{'taban':'踏板', ...}, //器械 列表    
+    goals:{'keeping':'保持状态', ...},     //目标 列表
+    coverBigUrl:'',  //封面大图的相对路径， /source/image/course/coverBig/jp5469933de7377.jpeg
+    status:'',    
   },
   ...
+
 }
 ```
