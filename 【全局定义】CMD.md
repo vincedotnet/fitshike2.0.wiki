@@ -6,17 +6,17 @@ cmd的返回格式为：{id1:{'cList':数组}, id2:{'cData':对象}, ...} 。
 
 例如：某个请求的返回可能是：
 
-cmd:{
+`cmd:{`
 
-  'c10':'cList':{
+  `'c10':'cList':{`
 
-    [{'msg':'hello world'}, {'msg':'hello world22'}, ...], 
+    `[{'msg':'hello world'}, {'msg':'hello world22'}, ...], `
 
-  },
+  `},`
 
-  'c20':'cData':{'route':'user.home', 'params':{}}
+  `'c20':'cData':{'route':'user.home', 'params':{}}`
 
-}
+`}`
 
 
 ================  以下为各个CMD子功能定义 =================
