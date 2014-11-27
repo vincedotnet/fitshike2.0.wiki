@@ -1,4 +1,4 @@
-# 1.评论模块 API (这是插件式模块，能使用于所有可以评论的功能) #
+# 1.评论模块 API (插件式模块，使用于所有可评论的页面) #
 ## 1.1 comment.post 提交评论 ##
 
 ### 特殊说明！ ###
@@ -26,4 +26,35 @@
 ### 返回处理： ###
 ```
 成功的话（code==0），server不返回值。client自行把该条评论拼装到页面上。
+```
+
+## 1.2 comment.lists 评论列表 ##
+
+### 特殊说明！ ###
+
+### 请求url： ###
+
+`/comment/lists`
+
+### 传参： ###
+```
+{
+  birthType:'', 
+  birthId:'', 
+  page:页数
+}
+```
+
+### 返回值： ###
+```
+refreshPageTotal : 布尔值，true表示这次会返回页码总数，client可以拿来重构页码
+pageTotalNum : 页码总数，只有refreshPageTotal = true的时候才是正确的值
+comments : {
+   
+}
+```
+
+### 返回处理： ###
+```
+参见refreshPageTotal这个返回值的说明
 ```
