@@ -1,14 +1,23 @@
 CMD的处理约定参见“Server和Client通信协议”。
+
 cmd的返回格式为：{id1:{'cList':数组}, id2:{'cData':对象}, ...} 。
+
 为什么有cList和cData的分别？ 某些子功能是可以循环执行多次的，这些子功能就一定会返回cList。反之，只能执行一次的就一定会返回cData。请根据不同的子功能ID来决定获取cList还是cData。
+
 例如：某个请求的返回可能是：
+
 cmd:{
+
   'c10':'cList':{
+
     [{'msg':'hello world'}, {'msg':'hello world22'}, ...], 
+
   },
 
   'c20':'cData':{'route':'user.home', 'params':{}}
+
 }
+
 
 ================  以下为各个CMD子功能定义 =================
 
