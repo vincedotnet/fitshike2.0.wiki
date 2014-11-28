@@ -31,6 +31,7 @@
 ## 1.2 comment.lists 评论列表 ##
 
 ### 特殊说明！ ###
+进入起源页面的时候，评论列表是没有页数来构造页码控件的，这时client端只需要先请求一次第一页（page=1），然后用返回的pageTotalNum先构造页码控件即可。详细规则参看返回值。
 
 ### 请求url： ###
 
@@ -50,7 +51,13 @@
 refreshPageTotal : 布尔值，true表示这次会返回页码总数，client可以拿来重构页码
 pageTotalNum : 页码总数，只有refreshPageTotal = true的时候才是正确的值
 comments : {
-   
+   id:'' 
+   content:'' //评论内容
+   userId:'' //用户ID，用来构造用户链接
+   userName:'' //用户名
+   atId:'' //可选。 父评论ID。
+   atName:'' //可选。 父评论用户名
+   postTime:'' //评论时间戳。
 }
 ```
 
