@@ -1,5 +1,5 @@
 # 1.Before相关 #
-## 1.1 intent.before   Before表单页面 ##
+## 1.1 intent.before   表单Before页面 ##
 
 ### 请求url： ###
 
@@ -27,7 +27,7 @@ lastTargets : { //上一次before的身体数据（target），可能为空，�
 canEdit : 布尔值。本表单能否编辑。
 ```
 
-## 1.2 intent.before.do   Before表单上传 ##
+## 1.2 intent.before.do   表单Before上传 ##
 
 ### 请求url： ###
 
@@ -45,7 +45,7 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 
 ```
 
-## 1.1 intent.after   After表单页面 ##
+## 1.1 intent.after   表单After页面 ##
 
 ### 请求url： ###
 
@@ -61,7 +61,7 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 和intent.before一样
 ```
 
-## 1.2 intent.after.do   After表单上传 ##
+## 1.2 intent.after.do   表单After上传 ##
 
 ### 请求url： ###
 
