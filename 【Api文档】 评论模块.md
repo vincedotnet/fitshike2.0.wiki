@@ -13,7 +13,7 @@
 {
   birthType:'', 
   birthId:'', 
-  parentId:被你回复的父评论的ID,不是回复则不传 
+  parentId:(可选)。被你回复的父评论的ID,不是回复则不传 
   content:评论内容，需要前端限制字数
 }
 ```
