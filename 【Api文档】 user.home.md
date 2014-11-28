@@ -15,14 +15,17 @@ client端每两个小时刷新一次页面
 
 ### 返回值： ###
 ```
-flowFlags= { //本页面有多种状态，显示哪种状态依据flowFlags的键值而定。注意！！以下键值不一定返回，需要先判断是否存在
+flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的键值而定。注意！！以下键值不一定返回，需要先判断是否存在
   noIntent:boolean, //true表示没有任何目标，参见 web-home-nothing.png
   endPlay:boolean, //true表示目标课程完成，参见 web-home-end-but-not-closed.png
   showBefore:boolean, //true表示需要显示before大图标，参见 web-home-side.png
   showAfter:boolean, //true表示需要显示after大图标，参见 web-home-side.png
 }
 
-courses = { //课程列表, 按日期顺序排序
+birthType : '' //作用参看课程Api的 course.view 部分
+birthId : '' //false or str , 作用参看课程Api的 course.view 部分
+
+courses : { //课程列表, 按日期顺序排序
   20141112:{
     id:'',
     title:'',   
@@ -35,6 +38,8 @@ courses = { //课程列表, 按日期顺序排序
     placeName:'',  //场地名称 
     duration:'', 视频时长，秒为单位
     status:'',   // played=已经过关的课； active=激活的课程； booked=预订的课程
+    continueTime:'', //active状态下才有这个值，作用参看课程Api的 course.view 部分
+    x:'', //active状态下才有这个值，作用参看课程Api的 course.view 部分
   },
   ...
 
