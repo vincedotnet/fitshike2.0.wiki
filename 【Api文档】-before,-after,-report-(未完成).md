@@ -44,3 +44,35 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 无，等UI的设计
 
 ```
+
+## 1.1 intent.after  After表单页面 ##
+
+### 请求url： ###
+
+`/intent/after`
+
+### 传参： ###
+```
+和intent.before一样
+```
+
+### 返回值： ###
+```
+和intent.before一样
+```
+
+## 1.2 intent.after.do  After表单上传 ##
+
+### 请求url： ###
+
+`/intent/after/do`
+
+### 传参： ###
+```
+和intent.before.do一样
+```
+
+### 返回值： ###
+```
+无
+```
