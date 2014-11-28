@@ -27,3 +27,20 @@ lastTargets : { //上一次before的身体数据（target），可能为空，�
 canEdit : 布尔值。本表单能否编辑。
 ```
 
+## 1.2 intent.before.do  before表单上传 ##
+
+### 请求url： ###
+
+`/intent/before/do`
+
+### 传参： ###
+```
+id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
+targets:
+```
+
+### 返回值： ###
+```
+无，等UI的设计
+
+```
