@@ -40,8 +40,8 @@ courses : { //课程列表, 按日期顺序排序
     placeName:'',  //场地名称 
     duration:'', 视频时长，秒为单位
     status:'',   // played=已经过关的课； active=激活的课程； booked=预订的课程
-    continueTime:'', //active状态下才有这个值，作用参看课程Api的 course.view 部分
-    x:'', //active状态下才有这个值，作用参看课程Api的 course.view 部分
+    continueTime:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
+    x:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
   },
   ...
 
