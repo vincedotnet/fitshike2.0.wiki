@@ -59,7 +59,7 @@ comments : {
     atId:'' //可选。 父评论的用户ID。
     atName:'' //可选。 父评论的用户名
     postTime:'' //评论时间戳。
-    descents:{ //二级评论的列表。数据和一级评论一样。client判断>=某个数的时候显示"更多评论"的链接，点击后请求comment.descents接口。
+    descents:{ //二级评论的列表。数据和一级评论一样（没有descents。）。client判断>=某个数的时候显示"更多评论"的链接，点击后请求comment.descents接口。
       id:{
          ...
       },
@@ -73,4 +73,31 @@ comments : {
 ### 返回处理： ###
 ```
 参见refreshPageTotal这个返回值的说明
+```
+
+## 1.3 comment.descents 二级评论列表 ##
+
+### 特殊说明！ ###
+二级评论和一级评论的显示逻辑是不一样的，具体看现成网站例子或者相关文档
+
+### 请求url： ###
+
+`/comment/descents`
+
+### 传参： ###
+```
+{
+  godFatherId:'',  //父评论ID
+  offset:'',   //（可选）。偏移数，例如=5的时候，将返回第6条及之后的评论
+}
+```
+
+### 返回值： ###
+```
+comments : { //和一般的评论返回数据相同，没有descents。
+  id:{
+      ...
+  },
+  ...
+}
 ```
