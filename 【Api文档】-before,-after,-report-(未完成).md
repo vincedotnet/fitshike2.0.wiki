@@ -1,1 +1,27 @@
-ffff
+# 1.Before相关 #
+## 1.1 intent.before  before表单页面 ##
+
+### 请求url： ###
+
+`/intent/before`
+
+### 传参： ###
+```
+id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
+```
+
+### 返回值： ###
+```
+intents : { //目标数据
+  id:'', 
+  title:'',  
+  coverSmallUrl:'', //封面小图
+}
+
+lastTargets : { //最新的身体数据（target），可能为空，如果有则预输入到表单上
+  'height':{'value':'173'}, //凡是身体数据的值，就当是字符串，直接粘贴到表单上即可
+  'weight':{'value':'67'},
+  ...
+}
+```
+
