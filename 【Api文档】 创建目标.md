@@ -13,9 +13,12 @@
 ### 返回值： ###
 ```
 intents : { //目标列表
-  id:'', 
-  title:'',  
-  coverSmallUrl:'', //封面小图
+  [
+    id:'', 
+    title:'',  
+    coverSmallUrl:'', //封面小图
+  ],
+  ...
 }
 
 lastTargets : { //最新的身体数据（target），可能为空，如果有则预输入到表单上
