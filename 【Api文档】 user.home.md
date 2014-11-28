@@ -24,6 +24,7 @@ flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的�
   endPlay:boolean, //true表示目标课程完成，参见 web-home-end-but-not-closed.png
   showBefore:boolean, //true表示需要显示before大图标，参见 web-home-side.png
   showAfter:boolean, //true表示需要显示after大图标，参见 web-home-side.png
+  promptBefore, //true表示需要显示“完善before”按钮
 }
 
 birthType : '' //作用参看课程Api的 course.view 部分
