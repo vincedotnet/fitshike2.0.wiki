@@ -58,12 +58,12 @@ POST  {email:'', name:'', pwd:'****'}
 
 ### 返回值： ###
 ```
-无
+result = int: 0是成功； 1是email不唯一； 2是name不唯一
 ```
 
 ### 返回处理： ###
 ```
-使用输入的email和密码ajax请求“上传登录表单”的api。
+result=0(成功)的情况下,使用输入的email和密码ajax请求“上传登录表单”的api。
 ```
 
 
