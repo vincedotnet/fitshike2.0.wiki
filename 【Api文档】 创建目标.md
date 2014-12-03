@@ -39,6 +39,7 @@ lastTargets : { //最新的身体数据（target），可能为空，如果有�
 {
   'id':'', 目标id
   'targets': 身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式
+  'gender': 男=male， 女=female
 }
 ```
 
