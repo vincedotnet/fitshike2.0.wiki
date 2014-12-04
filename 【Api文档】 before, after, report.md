@@ -111,7 +111,7 @@ recordDetail : {
     height:{value:''},
     ...
   }
-  compares : { //before 和 after对比的数据，正负值
+  compares : { //before 和 after对比的数据,字符串
     height:{value:''},
     ...
   }
