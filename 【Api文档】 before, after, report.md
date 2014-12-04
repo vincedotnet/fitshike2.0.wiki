@@ -115,5 +115,7 @@ recordDetail : {
     height:{value:''},
     ...
   }
+
+  //挑战数据图表有待补充。
 }
 ```
