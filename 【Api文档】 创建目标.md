@@ -27,7 +27,7 @@ lastTargets : { //最新的身体数据（target），可能为空，如果有�
   ...
 }
 
-gender : (可选)。男=male， 女=female。 如果值不为空则预输入到表单上，且禁止用户再选；如果没有，默认male
+gender : ''(可选)。男=male， 女=female。 如果值不为空则预输入到表单上，且禁止用户再选；如果没有，默认male
 ```
 
 ## 1.2 intent.setup  保存目标 ##
