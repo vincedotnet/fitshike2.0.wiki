@@ -76,3 +76,44 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 ```
 无
 ```
+
+
+## 1.3 intent.report   表单After上传 ##
+
+### 请求url： ###
+
+`/intent/after/do`
+
+### 传参： ###
+```
+id:目标记录的ID
+```
+
+### 返回值： ###
+```
+ending : 布尔值。 为true的时候要提示用户可以创建新计划（看UI）
+
+recordDetail : {
+
+  id : '' //目标记录的ID
+  passedNum : '' //完成训练的次数
+  percent: '' //完成训练的百分比
+  sourceIntent: { //目标的数据  
+    id:'', 
+    title:'',  
+    coverSmallUrl:'', //封面小图
+  }
+  beTargets : { //before 身体数据
+    height:{value:''},
+    ...
+  }
+  afTargets : { //after 身体数据
+    height:{value:''},
+    ...
+  }
+  compares : { //before 和 after对比的数据，正负值
+    height:{value:''},
+    ...
+  }
+}
+```
