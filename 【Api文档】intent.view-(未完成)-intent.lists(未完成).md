@@ -14,9 +14,9 @@
 		intro : '' //图文介绍
     }
 
-    {birthType :''}
+    birthType :''
 
-	{birthId :''}
+    birthId :''
 
 ###1.2 intent.lists 页面
 
