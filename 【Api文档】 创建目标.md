@@ -40,7 +40,7 @@ gender : ''(可选)。男=male， 女=female。 如果值不为空则预输入�
 ```
 {
   'id':'', 目标id
-  'targets': 身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式
+  'targets': 身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式，空的不传。
   'gender':  只有第一次才传。
 }
 ```
