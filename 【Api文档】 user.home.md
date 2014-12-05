@@ -21,11 +21,11 @@
 ```
 flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的键值而定。
               //注意！！以下键值不一定返回，需要先判断是否存在
-  noIntent:boolean, //true表示没有任何目标，参见 web-home-nothing.png
-  endPlay:boolean, //true表示目标课程完成，参见 web-home-end-but-not-closed.png
-  showBefore:boolean, //true表示需要显示before大图标，参见 web-home-side.png
-  showAfter:boolean, //true表示需要显示after大图标，参见 web-home-side.png
-  promptBefore, //true表示需要显示“完善before”按钮
+  noIntent:boolean, //(可选)。true表示没有任何目标，参见 web-home-nothing.png
+  endPlay:boolean, //(可选)。true表示目标课程完成，参见 web-home-end-but-not-closed.png
+  showBefore:boolean, //(可选)。true表示需要显示before大图标，参见 web-home-side.png
+  showAfter:boolean, //(可选)。true表示需要显示after大图标，参见 web-home-side.png
+  promptBefore, //(可选)。true表示需要显示“完善before”按钮
 }
 
 birthType : '' //作用参看课程Api的 course.view 部分
