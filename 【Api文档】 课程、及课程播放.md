@@ -19,6 +19,7 @@ course : { //课程信息，其它默认的数据返回可参见user.home Api。
   ...
   status:'',   // locked=不可播放的课程； active=可播放的课程
 }
+commentBirthType : '' //参看评论Api文档，此值作为'birthType', course里面的id作为'birthId'，即可使用评论Api
 birthType = false or str //起源类型，如果非false，则需要在开始or继续播放的API中回传server
 birthId = false or str //起源ID，如果非false，则需要在开始or继续播放的API中回传server
 x = false or str //播放时间点，如果非false，则需要在开始or继续播放的API中回传server
