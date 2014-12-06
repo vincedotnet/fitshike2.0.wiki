@@ -27,6 +27,7 @@ flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的�
   promptBefore, //(可选)。true表示需要显示“完善before”按钮
 }
 
+commentBirthType : '' //参看评论Api文档，此值作为'birthType', courses里面没节课的id作为'birthId'，即可使用评论Api
 birthType : '' //作用参看课程Api的 course.view 部分
 birthId : '' //false or str , 作用参看课程Api的 course.view 部分
 
