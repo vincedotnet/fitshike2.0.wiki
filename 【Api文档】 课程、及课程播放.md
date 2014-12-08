@@ -101,3 +101,37 @@ playId : '' //本次播放记录ID，在course.playing中回传
 ```
 
 ## 2.3 course.play.target 播放中上传指标数据 ##
+
+### 请求url： ###
+
+`/course/play/target`
+
+### 传参： ###
+```
+playId:参见course.play说明
+targets:格式和上传身体数据一样，比如targets[pushups60s]=10
+```
+
+### 返回值： ###
+```
+无
+如果播放中途出了 code!=0\网络连接\ 等任何问题的话，应该显示个图标警告用户可以重连什么的
+```
+
+## 2.4 course.play.conclude 播放中反馈难易 ##
+
+### 请求url： ###
+
+`/course/play/conclude`
+
+### 传参： ###
+```
+playId:参见course.play说明
+isHard:难=1，易=0 。注意！如果到达选择难易结束时间还没有选，则自动请求该接口且“不传此值”！
+```
+
+### 返回值： ###
+```
+无
+如果播放中途出了 code!=0\网络连接\ 等任何问题的话，应该显示个图标警告用户可以重连什么的
+```
