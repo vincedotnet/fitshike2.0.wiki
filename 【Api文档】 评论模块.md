@@ -2,7 +2,7 @@
 ## 1.1 comment.post 提交评论 ##
 
 ### 特殊说明！ ###
-评论模块的起源（课程，教练，目标等），都是取决于birthType, birthId这两个参数（！名称不一定是它们）。所以，在需要插入评论模块的页面，server都会先返回birthType, birthId这个参数，client只需要在相应的api中原样回传即可。
+评论模块的起源（课程，教练，目标等），都是取决于birthType, birthId这两个参数。所以，在需要插入评论模块的页面，server都会先返回birthType, birthId（！名称不一定是它们）这个参数，client只需要在相应的api中原样回传即可。
 
 ### 请求url： ###
 
