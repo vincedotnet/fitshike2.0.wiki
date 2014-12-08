@@ -66,7 +66,7 @@ events: { //课程交互信息。
     'subTitle' : '', //二级标题
     'style' : int, //样式（颜色），1 or 2
   }, ...]
- 'counter' : [{ //指标数据输入
+ 'counter' : [{ //指标数据输入。 上传接口参看2.3 course.play.target
     'startTime' : int, 
     'duration' : int, 
     'metric' : '', //指标key，具体常量定义参看“【全局常量】指标数据”
@@ -99,3 +99,5 @@ playId : '' //本次播放记录ID，在course.playing中回传
 无。
 如果播放中途出了 code!=0\网络连接\ 等任何问题的话，应该显示个图标警告用户可以重连什么的
 ```
+
+## 2.3 course.play.target 播放中上传指标数据 ##
