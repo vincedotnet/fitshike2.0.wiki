@@ -17,7 +17,7 @@ intentDetail :
     id:'', 
     title:'',  
     coverSmallUrl:'', //封面小图
-	intro:'', //图文简介
+	detail:'', //图文简介
 	coverBigUrl:'' //封面大图
   }
 
