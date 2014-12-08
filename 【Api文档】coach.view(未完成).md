@@ -15,6 +15,7 @@
 coachDetail :  //教练详情
   {
     id:'', 
+    userId:'', //教练对应的用户Id
     name:'',  
     coverBigUrl:'', //封面大图
 	intro:'',图文详细介绍
