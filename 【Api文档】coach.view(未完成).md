@@ -1,0 +1,26 @@
+# 1.教练API #
+## 1.1 coach.view 页面  ##
+
+### 请求url： ###
+
+`/coach/view`
+
+### 传参： ###
+```
+{id:'教练id'}
+```
+
+### 返回值： ###
+```
+coachDetail :  //教练详情
+  {
+    id:'', 
+    name:'',  
+    coverBigUrl:'', //封面大图
+	intro:'',图文介绍
+  }
+
+birthType : '' //请求comment
+birthId : '' //请求comment
+
+```
