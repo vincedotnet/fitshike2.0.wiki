@@ -47,9 +47,12 @@ courses : { //课程列表, 按日期顺序排序
     status:'',   // played=已经练过的课； active=激活的课程； booked=预订的课程
     continueTime:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
     x:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
-    coachId:'', //教练Id(可选)。
-    coachUserId:'', //教练用户id(可选)。
-    coachName:'', //教练名(可选)。
+    coach:{
+        id:'', //教练Id(可选)。
+        userId:'', //教练用户id(可选)。
+        name:'', //教练名(可选)。
+        intro:'', //教练一句话简介
+    }
   },
   ...
 
