@@ -38,7 +38,7 @@ birthId : '', //请求comment
 
 ### 返回值： ###
 ```
-intents : [ //目标列表
+intents : [ //目标列表，按照时间降序排列
   {
 	sourceIntent ：{
 						id:'', 
