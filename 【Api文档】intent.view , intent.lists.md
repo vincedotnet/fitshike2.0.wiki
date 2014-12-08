@@ -21,8 +21,8 @@ intentDetail :
 	coverBigUrl:'' //封面大图
   }
 
-birthType : ''
-birthId : ''
+birthType : '', //请求comment
+birthId : '', //请求comment
 ```
 
 ## 1.2 intent.lists 页面##
