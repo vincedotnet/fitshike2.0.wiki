@@ -18,7 +18,8 @@ coachDetail :  //教练详情
     userId:'', //教练对应的用户Id
     name:'',  
     coverBigUrl:'', //封面大图
-	intro:'',图文详细介绍
+    intro:'', //教练一句话介绍
+    detail:'', //教练详情
   }
 
 birthType : '' //请求comment
