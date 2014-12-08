@@ -12,7 +12,7 @@ id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
 
 ### 返回值： ###
 ```
-intents : { //目标数据
+intent : { //目标数据
   id:'', 
   title:'',  
   coverSmallUrl:'', //封面小图
