@@ -47,28 +47,31 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 ### 返回值： ###
 ```
 events: { //课程交互信息。
- 'audio' : { //音频类
-    'startTime' : '', //开始时间，秒数
-    'audio' : '', //音频文件的相对url
-  }
- 'notice' : { //提示类
+ 'audio' : [ //音频类。 里面都是数组，其它类型也是。
+    { 
+      'startTime' : '', //开始时间，秒数
+      'audio' : '', //音频文件的相对url
+    },
+    ...
+  ]
+ 'notice' : [{ //提示类
     'startTime' : '', 
     'duration' : '', //持续时间
     'subTitle' : '', //提示内容
-  }
- 'process' : { //进度条
+  }, ...]
+ 'process' : [{ //进度条
     'startTime' : '', 
     'duration' : '', 
     'title' : '', //一级标题
     'subTitle' : '', //二级标题
     'style' : '', //样式（颜色），1 or 2
-  }
- 'counter' : { //指标数据输入
+  }, ...]
+ 'counter' : [{ //指标数据输入
     'startTime' : '', 
     'duration' : '', 
     'metric' : '', //指标key，具体常量定义参看“【全局常量】指标数据”
     'title' : '', //指标标题
-  }
+  }, ...]
 }
 videoUrl: '' //视频相对地址
 playId : '' //本次播放记录ID，在course.playing中回传
