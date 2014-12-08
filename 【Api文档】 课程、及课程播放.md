@@ -46,7 +46,7 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 
 ### 返回值： ###
 ```
-events: { //课程交互信息。
+events: { //课程交互信息。里面各类型都是可选为空的。
  'audio' : [ //音频类。 里面都是按startTime排序的数组，其它类型也是。
     { 
       'startTime' : int, //开始时间，秒数
