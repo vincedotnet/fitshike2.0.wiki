@@ -25,7 +25,7 @@ commentId :'', 发表的评论的ID
 
 ### 返回处理： ###
 ```
-成功的话（code==0），server不返回值。client自行把该条评论拼装到页面上。
+成功的话（code==0），client自行把该条评论加上返回的ID拼装到页面上。
 ```
 
 ## 1.2 comment.lists 评论列表 ##
