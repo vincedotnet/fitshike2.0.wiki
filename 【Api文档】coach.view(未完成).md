@@ -17,7 +17,7 @@ coachDetail :  //教练详情
     id:'', 
     name:'',  
     coverBigUrl:'', //封面大图
-	intro:'',图文介绍
+	intro:'',图文详细介绍
   }
 
 birthType : '' //请求comment
