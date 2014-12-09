@@ -45,7 +45,7 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 
 ```
 
-## 1.1 intent.after   表单After页面 ##
+## 1.3 intent.after   表单After页面 ##
 
 ### 请求url： ###
 
@@ -61,7 +61,7 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 和intent.before一样
 ```
 
-## 1.2 intent.after.do   表单After上传 ##
+## 1.4 intent.after.do   表单After上传 ##
 
 ### 请求url： ###
 
@@ -78,11 +78,14 @@ targets:身体数据数组 表单的name分别是targets[height], targets[weight
 ```
 
 
-## 1.3 intent.report   表单After上传 ##
+## 1.5 intent.report   报表 ##
+
+### 特殊说明 ###
+这个页面是不需登录即可访问、可分享的。所以返回的数据里会有该记录的实际用户(isMe, userBrief)等，前端作交互和链接的时候需做一些判断。
 
 ### 请求url： ###
 
-`/intent/after/do`
+`/intent/report`
 
 ### 传参： ###
 ```
