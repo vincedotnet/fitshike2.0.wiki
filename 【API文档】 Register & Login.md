@@ -53,7 +53,7 @@ result = int
 
 ### 传参： ###
 ```
-POST  {email:'', name:'', pwd:'****'}
+POST  {email:'', name:'', pwd:'****', year:出生年份}
 ```
 
 ### 返回值： ###
