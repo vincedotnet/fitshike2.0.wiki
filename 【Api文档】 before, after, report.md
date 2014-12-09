@@ -94,7 +94,14 @@ id:目标记录的ID
 
 ### 返回值： ###
 ```
-ending : 布尔值。 为true的时候要提示用户可以创建新计划（看UI）
+isMe : 布尔值。为true表示报表是本用户的。false表示是其他用户的。
+
+ending : 布尔值。 为true的时候要提示用户可以创建新计划（同时也应该要看isMe是否==true）
+
+userBrief : { //该计划所属用户的数据
+  id : '' //用户ID
+  name : '' //用户name
+}
 
 recordDetail : {
 
@@ -118,7 +125,16 @@ recordDetail : {
     height:{value:''},
     ...
   }
+}
 
-  //挑战数据图表有待补充。
+targetReports : { //图报表，里面的各项指标都是可选的。常量定义看【全局常量】指标数据
+  'pushups60s' : [
+    {
+       'value' : '' //指标的值
+       'date' : '' //该值的日期
+    },
+    ...
+  ],
+  '''
 }
 ```
