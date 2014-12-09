@@ -29,6 +29,9 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 # 2.课程播放 API #
 ## 2.1 course.play 开始或者继续播放 ##
 
+### 特殊说明！ ###
+如果用户在client端播放过程中暂停了播放，但没有退出进入播放的那个页面（user.home或者course.view等），这个时候用户再点击“开始播放”或者“继续播放”都不应该再请求服务器端，直接client端触发播放。但如果用户刷新了(user.home或者course.view等)，就得重新全按server Api走。
+
 ### 请求url： ###
 
 `/course/play`
