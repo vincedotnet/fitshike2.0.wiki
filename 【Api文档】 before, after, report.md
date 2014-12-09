@@ -113,21 +113,21 @@ recordDetail : {
     title:'',  
     coverSmallUrl:'', //封面小图
   }
-  beTargets : { //before 身体数据
+  beTargets : { //before 身体数据， 可能返回空数组
     height:{value:''},
     ...
   }
-  afTargets : { //after 身体数据
+  afTargets : { //after 身体数据，可能返回空数组
     height:{value:''},
     ...
   }
-  compares : { //before 和 after对比的数据,字符串
+  compares : { //before 和 after对比的数据,字符串。可能返回空数组
     height:{value:''},
     ...
   }
 }
 
-targetReports : { //图报表，里面的各项指标都是可选的。常量定义看【全局常量】指标数据
+targetReports : { //图报表，可能返回空数组。常量定义看【全局常量】指标数据
   'pushups60s' : [
     {
        'value' : '' //指标的值
