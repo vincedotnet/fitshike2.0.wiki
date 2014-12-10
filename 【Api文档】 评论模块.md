@@ -91,7 +91,7 @@ comments : {
 ### 传参： ###
 ```
 {
-  godFatherId:'',  //父评论ID
+  godFatherId:'',  //所属一级评论的ID
   offset:'',   //（可选）。偏移数，例如=5的时候，将返回第6条及之后的评论
 }
 ```
