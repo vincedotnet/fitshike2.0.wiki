@@ -51,7 +51,8 @@ commentId :'', 发表的评论的ID
 refreshPageTotal : 布尔值，true表示这次会返回页码总数，client可以拿来重构页码
 pageTotalNum : 页码总数，只有refreshPageTotal = true的时候才是正确的值
 comments : {
-  id:{
+ [
+  {
     id:'' 
     content:'' //评论内容
     userId:'' //用户ID，用来构造用户链接
@@ -60,13 +61,16 @@ comments : {
     atName:'' //可选。 父评论的用户名
     postTime:'' //评论时间戳。
     descents:{ //二级评论的列表。数据和一级评论一样（没有descents。）。client判断>=某个数的时候显示"更多评论"的链接，点击后请求comment.descents接口。
-      id:{
+     [
+      {
          ...
       },
       ...
+     ]
     }
   },
   ...
+ ]
 }
 ```
 
@@ -95,9 +99,11 @@ comments : {
 ### 返回值： ###
 ```
 comments : { //和一般的评论返回数据相同，没有descents。
-  id:{
+ [
+  {
       ...
   },
   ...
+ ]
 }
 ```
