@@ -27,10 +27,10 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
 ```
 
 # 2.课程播放 API #
-## 2.1 course.play 开始或者继续播放 ##
+## 2.1 course.play 开始or继续播放or重播 ##
 
 ### 特殊说明！ ###
-如果用户在client端播放过程中暂停了播放，但没有退出进入播放的那个页面（user.home或者course.view等），这个时候用户再点击“开始播放”或者“继续播放”都不应该再请求服务器端，直接client端触发播放。但如果用户刷新了(user.home或者course.view等)，就得重新全按server Api走。
+如果用户在client端播放过程中暂停了播放，但没有退出进入播放的那个页面（user.home或者course.view等），这个时候用户再点击“开始播放”或者“继续播放”都不应该再请求服务器端，直接client端触发播放。但如果用户刷新了(user.home或者course.view等)，就得重新全按server Api走。（注意！这里的逻辑和"重播"是没有关系的）
 
 ### 请求url： ###
 
@@ -43,7 +43,8 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
   birthType:参见course.view说明, 
   birthId:参见course.view说明, 
   x:参见course.view说明, 
-  type:'start'=从头开始播放； 'continue'=继续上次进度播放
+  type:'start'=从头开始播放； 'continue'=继续上次进度播放； 'replay'=重播
+  replayId:把server之前返回的replayId传给server，同时type必须=='replay'
 }
 ```
 
@@ -94,6 +95,7 @@ playId : '' //本次播放记录ID，在course.playing中回传
 {
   playId:参见course.play说明,
   played:当前播放进度的秒数, 
+  type:如果本次播放是属于“重播”，必须type=='replay'
 }
 ```
 
@@ -122,6 +124,9 @@ targets:格式和上传身体数据一样，比如targets[pushups60s]=10
 ```
 
 ## 2.4 course.play.conclude 播放中反馈难易 ##
+
+### 特殊说明！ ###
+“重播”中不能调用本接口！！
 
 ### 请求url： ###
 
