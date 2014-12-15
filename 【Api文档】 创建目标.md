@@ -28,6 +28,10 @@ lastTargets : { //最新的身体数据（target），可能为空，如果有�
 }
 
 gender : ''(可选)。男=male， 女=female。 如果值不为空则预输入到表单上，且禁止用户再选；如果没有，默认male
+
+activeRecord : { //false or object. 如果当前有未关闭的目标，返回该目标记录的数据。否则返回FALSE。
+  ...
+}
 ```
 
 ## 1.2 intent.setup  保存目标 ##
