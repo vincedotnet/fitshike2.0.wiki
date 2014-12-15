@@ -56,6 +56,10 @@ courses : { //课程列表, 按日期顺序排序
     }
   },
   ...
+}
 
+recordBrief: { //false or object. 如果flowFlags.noIntent==false，返回当前目标记录的数据。否则返回FALSE。
+                 //返回的object数据参见intent.lists里面的每一个对象的格式。
+  ...
 }
 ```
