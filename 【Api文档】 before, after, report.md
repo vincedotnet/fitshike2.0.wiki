@@ -39,7 +39,7 @@ canEdit : 布尔值。本表单能否编辑。
 ```
 id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
 targets:身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式
-上传照片：文件形式下key=photo, base64形式下key=photo_str。两种只能传一种。
+上传照片：(可选)。文件形式下key=photo, base64形式下key=photo_str。两种只能传一种。文件格式限制在jpg(jpeg),png
 ```
 
 ### 返回值： ###
