@@ -106,8 +106,8 @@ userBrief : { //该计划所属用户的数据
 recordDetail : {
 
   id : '' //目标记录的ID
-  passedNum : '' //完成训练的次数
-  percent: '' //完成训练的百分比
+  passedNum : int //完成训练的次数
+  percent: int //完成训练的百分比
   sourceIntent: { //目标的数据  
     id:'', 
     title:'',  
