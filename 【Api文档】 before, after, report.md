@@ -24,6 +24,8 @@ lastTargets : { //上一次before的身体数据（target），可能为空，�
   ...
 }
 
+photo:'' //空字符串或者照片的相对url
+
 canEdit : 布尔值。本表单能否编辑。
 ```
 
@@ -37,6 +39,7 @@ canEdit : 布尔值。本表单能否编辑。
 ```
 id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
 targets:身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式
+上传照片：文件形式下key=photo, base64形式下key=photo_str。两种只能传一种。
 ```
 
 ### 返回值： ###
@@ -117,6 +120,10 @@ recordDetail : {
     title:'',  
     coverSmallUrl:'', //封面小图
   }
+
+  bePhoto:'' //空字符串或者before照片的相对url
+  afPhoto:'' //空字符串或者after照片的相对url
+
   beTargets : { //before 身体数据， 可能返回空数组
     height:{value:''},
     ...
