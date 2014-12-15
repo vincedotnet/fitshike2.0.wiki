@@ -108,6 +108,10 @@ recordDetail : {
   id : '' //目标记录的ID
   passedNum : int //完成训练的次数
   percent: int //完成训练的百分比
+  start:'', //训练计划开始时间
+  end:'', //训练计划结束时间
+  status : '' //状态码，参看intent.lists
+
   sourceIntent: { //目标的数据  
     id:'', 
     title:'',  
