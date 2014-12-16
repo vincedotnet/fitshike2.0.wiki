@@ -53,7 +53,7 @@ activeRecord : { //false or object. 如果当前有未关闭的目标，返回�
 
 ### 返回值： ###
 ```
-无
+recordId:新创建成功的目标记录ID
 ```
 
 ### 返回处理： ###
