@@ -12,10 +12,8 @@ id:目标记录的ID，从前一个页面的server端获取(user.home的birthId)
 
 ### 返回值： ###
 ```
-intent : { //目标数据
-  id:'', 
-  title:'',  
-  coverSmallUrl:'', //封面小图
+recordBrief: { //当前目标记录的数据。参见intent.lists里面的每一个对象的格式。
+  ...
 }
 
 lastTargets : { //上一次before的身体数据（target），可能为空，如果有则预输入到表单上
