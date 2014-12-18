@@ -23,7 +23,7 @@ coachDetail :  //教练详情
     courses:[{ // 教练的课程数组  最多20条数据
             id:'', //课程id
 	    title:'', //课程标题
-	    coverBigUrl:'', //课程封面图
+	    coverSmallUrl:'', //课程封面图
 	    duration:'', //视频时长（秒数）
     }, ...] 
   }
