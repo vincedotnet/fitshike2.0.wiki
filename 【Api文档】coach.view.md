@@ -20,6 +20,12 @@ coachDetail :  //教练详情
     coverBigUrl:'', //封面大图
     intro:'', //教练一句话介绍
     detail:'', //教练详情
+    courses:[{ // 教练的课程数组  最多20条数据
+            id:'', //课程id
+	    title:'', //课程标题
+	    coverBigUrl:'', //课程封面图
+	    duration:'', //视频时长（秒数）
+    }, ...] 
   }
 
 birthType : '' //请求comment
