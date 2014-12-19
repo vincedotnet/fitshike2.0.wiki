@@ -15,8 +15,7 @@
 coachDetail :  //教练详情
   {
     id:'', 
-    userId:'', //教练对应的用户Id
-    name:'',  
+    userBrief:{} //教练对应的用户的block [brief]
     coverBigUrl:'', //封面大图
     intro:'', //教练一句话介绍
     detail:'', //教练详情
