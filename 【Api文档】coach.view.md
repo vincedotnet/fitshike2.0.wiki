@@ -28,7 +28,7 @@ coachDetail :  //教练详情
     }, ...] 
   }
 
-birthType : '' //请求comment
-birthId : '' //请求comment
+birthType : '' //请求comment(评论用户)
+birthId : '' //请求comment(为用户id)
 
 ```
