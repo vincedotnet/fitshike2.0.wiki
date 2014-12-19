@@ -63,3 +63,20 @@ intents : [ //目标记录列表，按照时间降序排列
 ```
 无
 ```
+
+## 1.3 intent.detail.article 页面  ##
+
+### 请求url： ###
+
+`/intent/detail/article`
+
+### 传参： ###
+```
+{id:'id'}
+```
+
+### 返回值： ###
+```
+detail :  //详情
+
+```
