@@ -50,8 +50,7 @@ courses : { //课程列表, 按日期顺序排序
     replayId:'', //(可选)。在status不等于'active'的情况下，有可能返回这个值。如果返回了，就表明可以“重播”，参看course.play接口
     coach:{ //全部可选
         id:'', //教练Id。
-        userId:'', //教练用户id。
-        name:'', //教练名。
+        userBrief:{ }  //用户数据block
         intro:'', //教练一句话简介
     }
   },
