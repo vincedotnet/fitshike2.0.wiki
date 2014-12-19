@@ -86,6 +86,7 @@ result :(可选)。 有此值且等于0为成功
 userBrief : {
   id : '', //用户ID
   name : '', //用户name
+  avatarUrl : '', //空字符串或者用户头像url
 }
 ```
 
