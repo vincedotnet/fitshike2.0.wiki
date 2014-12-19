@@ -55,8 +55,7 @@ comments : {
   {
     id:'' 
     content:'' //评论内容
-    userId:'' //用户ID，用来构造用户链接
-    userName:'' //用户名
+    userBrief:{ }  //用户数据block
     atId:'' //可选。 父评论的用户ID。
     atName:'' //可选。 父评论的用户名
     postTime:'' //评论时间戳。
