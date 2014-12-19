@@ -31,3 +31,20 @@ birthType : '' //请求comment(评论用户)
 birthId : '' //请求comment(为用户id)
 
 ```
+
+## 1.2 coach.detail.article 页面  ##
+
+### 请求url： ###
+
+`/coach/detail/article`
+
+### 传参： ###
+```
+{id:'教练id'}
+```
+
+### 返回值： ###
+```
+detail :  //教练详情
+
+```
