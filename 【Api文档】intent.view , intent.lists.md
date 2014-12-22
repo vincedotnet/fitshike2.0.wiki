@@ -17,7 +17,7 @@ intentDetail :
     id:'', 
     title:'',  
     coverSmallUrl:'', //封面小图
-    preview:'', //10秒钟预览视频
+    preview:'', //10秒钟预览视频（绝对地址）
     detail:'', //图文简介
     coverBigUrl:'' //封面大图
   }
