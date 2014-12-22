@@ -39,6 +39,7 @@ courses : { //课程列表, 按日期顺序排序
     levelName:'',  //难易度名称   
     instruments:{'taban':'踏板', ...}, //器械列表： 标识=》名称    
     goals:{'keeping':'保持状态', ...},     //目标列表： 标识=》名称
+    coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
     coverBigUrl:'',  //封面大图的相对路径， /source/image/course/coverBig/jp5469933de7377.jpeg
     place:'',  //场地标识 
     placeName:'',  //场地名称 
