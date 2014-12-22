@@ -17,8 +17,9 @@ intentDetail :
     id:'', 
     title:'',  
     coverSmallUrl:'', //封面小图
-	detail:'', //图文简介
-	coverBigUrl:'' //封面大图
+    preview:'', //10秒钟预览视频
+    detail:'', //图文简介
+    coverBigUrl:'' //封面大图
   }
 
 birthType : '', //请求comment
