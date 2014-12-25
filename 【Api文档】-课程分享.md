@@ -9,7 +9,6 @@
 ### 传参： ###
 ```
 {
-    userId : '' //用户id,
     playId : '' //本次播放记录ID，参看course.play
 }
 ```
