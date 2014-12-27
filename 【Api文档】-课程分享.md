@@ -33,12 +33,14 @@ course : {
       'value':'', // 仰卧起坐 挑战次数
     }
     ...  
-  } 
+  },
+  userBrief : { //
+    id:'', //用户id
+    name:'', //用户名
+    isAnon:'',//是否匿名用户
+    avatarUrl：'' //用户头像
+  }
 }
-user : { //
-  id:'', //用户id
-  name:'', //用户名
-  avatarUrl：'' //用户头像
-}
+
 
 ```
