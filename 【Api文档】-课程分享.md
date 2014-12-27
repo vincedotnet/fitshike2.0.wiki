@@ -20,6 +20,8 @@ course : {
     id:'', //课程id
     title:'',//课程标题
     coverSmallUrl:'',//课程小封面
+    coverBigUrl:'', //课程封面
+    level:'',//难度
     duration:'',//视频时长（秒数）
   },
   calorie:'',   // 卡路里
@@ -29,7 +31,8 @@ course : {
     },
     'crunch60s':{
       'value':'', // 仰卧起坐 挑战次数
-    }  
+    }
+    ...  
   } 
 }
 user : { //
