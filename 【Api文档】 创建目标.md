@@ -18,6 +18,7 @@ intents : [ //目标列表
     title:'',  
     coverSmallUrl:'', //封面小图
     preview:'', //10秒钟预览视频地址（绝对地址）
+    intro:'', //训练计划一句话简介
   },
   ...
 ]
