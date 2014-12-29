@@ -41,6 +41,7 @@ course : {
     avatarUrl：'' //用户头像
   }
 }
+playId:'' //回传本次播放记录ID，参看course.play
 
 
 ```
