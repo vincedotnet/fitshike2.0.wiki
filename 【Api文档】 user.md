@@ -25,10 +25,10 @@
 
 ### 传参： ###
 ```
-recordId:  //intentRecord id
-targets: //
-gender:
-year:
+recordId:  //intentRecord id， 目标记录ID
+targets: //和其它提交身体数据的方式相同，如提交体重：targets[weight]=120
+gender: //性别
+year: //出生年份
 
 ```
 
