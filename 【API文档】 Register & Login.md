@@ -98,6 +98,7 @@ userBrief : {
   id : '', //用户ID
   name : '', //用户name
   avatarUrl : '', //空字符串或者用户头像url
+  isAnon: boolean, //true表示这是个匿名用户
 }
 ```
 
