@@ -26,6 +26,8 @@ flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的�
   showAfter:boolean, //(可选)。true表示需要显示after大图标，参见 web-home-side.png
   promptBefore, //(可选)。true表示需要显示“完善before”按钮
   promptWeight, //(可选)。true表示需要建议用户填体重
+  promptGender, //(可选)。true表示需要建议用户填性别
+  promptYear, //(可选)。true表示需要建议用户填出生年份
 }
 
 commentBirthType : '' //参看评论Api文档，此值作为'birthType', courses里面每节课的id作为'birthId'，即可使用评论Api
