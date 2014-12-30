@@ -15,3 +15,24 @@
 ```
 无
 ```
+
+## 1.2 user.setfor.calorie 提交计算卡路里所需的信息 ##
+
+
+### 请求url： ###
+
+`/user/setfor/calorie`
+
+### 传参： ###
+```
+recordId:  //intentRecord id
+targets: //
+gender:
+year:
+
+```
+
+### 返回值： ###
+```
+无
+```
