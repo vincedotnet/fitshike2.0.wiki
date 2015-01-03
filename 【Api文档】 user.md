@@ -38,7 +38,7 @@ year: //可选。出生年份
 ```
 
 
-## 1.3 auth.pwd.store 设置密码 ##
+## 1.3 auth.pwd.store 重置密码 ##
 
 
 ### 请求url： ###
@@ -49,6 +49,72 @@ year: //可选。出生年份
 ```
 pwd:  //旧密码
 newPwd: //新密码。前端需要检查正则格式
+
+```
+
+### 返回值： ###
+```
+result:int  =0表明修改成功
+```
+
+
+## 1.4 auth.forgot 忘记密码(邮箱表单页面) ##
+
+
+### 请求url： ###
+
+`/auth/forgot`
+
+
+
+## 1.5 auth.remind 忘记密码邮件发送 ##
+
+
+### 请求url： ###
+
+`/auth/remind`
+
+### 传参： ###
+```
+email:  //用户邮箱
+
+```
+
+### 返回值： ###
+```
+无
+```
+
+
+## 1.6 auth.pwd.resetbytoken 重置密码表单（从忘记密码邮件点击过来） ##
+
+
+### 请求url： ###
+
+`/auth/pwd/resetbytoken`
+
+### 传参： ###
+```
+pwdToken:  //重置密码token，此参数已经自动附带在邮件链接中
+
+```
+
+### 返回值： ###
+```
+pwdToken： //重置密码token，原样放在表单hidden域，随新密码上传
+```
+
+## 1.7 auth.pwd.storebytoken 重置密码（从忘记密码邮件点击过来） ##
+
+
+### 请求url： ###
+
+`/auth/pwd/storebytoken`
+
+### 传参： ###
+```
+pwdToken:  //重置密码token
+newPwd:  //新密码。前端需要检查正则格式
 
 ```
 
