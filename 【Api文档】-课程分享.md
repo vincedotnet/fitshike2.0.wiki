@@ -16,13 +16,8 @@
 ### 返回值： ###
 ```
 course : { 
-  sourceCourse{
-    id:'', //课程id
-    title:'',//课程标题
-    coverSmallUrl:'',//课程小封面
-    coverBigUrl:'', //课程封面
-    level:'',//难度
-    duration:'',//视频时长（秒数）
+  courseBrief{
+    //参看user.home
   },
   calorie:'',   // 卡路里
   targets:{ //挑战数据 （可能为空）
