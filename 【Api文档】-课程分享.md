@@ -20,6 +20,7 @@ course : {
     //参看user.home
   },
   calorie:'',   // 卡路里
+  startTime:'',//课程播放时间
   targets:{ //挑战数据 （可能为空）
     'pushups60s':{ 
       'value':'', // 俯卧撑 挑战的次数
