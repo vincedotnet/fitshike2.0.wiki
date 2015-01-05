@@ -25,7 +25,7 @@ cmd的返回格式为：{id1:{'cList':数组}, id2:{'cData':对象}, ...} 。
 
 ID标识： c05
 
-cData： { BLOCK packageBrief }
+cData： { BLOCK=packageBrief }
 
 备注： 当code=100010的时候，会返回这个CMD（其它情况下也可能返回本CMD，code和cmd的关系参看通信协议文档）。
      因此，当code等于该值的时候，不处理任何事情（既不报错也不调用返回函数）。
