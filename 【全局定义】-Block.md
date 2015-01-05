@@ -1,5 +1,5 @@
 ```
-{  // packageBrief
+{  // BLOCK packageBrief
   verCode : int //包的version code 
   verName : str //包的version name 
   verForce : int //向下兼容的最低版本(version code) 
