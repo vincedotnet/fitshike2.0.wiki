@@ -1,0 +1,22 @@
+## 1.1 configs 客户端获取全局配置 ##
+
+### 请求url： ###
+
+`/configs`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+domains: { //域名，格式例如：asset.fitshike.com
+  api : str //api域名
+  asset: str //静态文件（css,js）域名
+  photo: str //图片域名
+  media : str //媒体（视频，音频）域名
+}
+
+versionUpdate : false or {BLOCK packageBrief}
+```
