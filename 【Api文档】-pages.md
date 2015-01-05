@@ -18,5 +18,5 @@ domains: { //域名，格式例如：asset.fitshike.com
   media : str //媒体（视频，音频）域名
 }
 
-versionUpdate : false or {BLOCK packageBrief} //有可升级包的时候返回packageBrief，否则返回false
+versionUpdate : false or {BLOCK=packageBrief} //有可升级包的时候返回packageBrief，否则返回false
 ```
