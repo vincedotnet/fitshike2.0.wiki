@@ -74,7 +74,7 @@ cData：
 
 ID标识： c30
 
-cList： 
+cData： 
 
             'count'=>'', // 私信的条数           
 
