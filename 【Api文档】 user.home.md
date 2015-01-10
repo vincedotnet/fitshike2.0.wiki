@@ -49,6 +49,7 @@ courses : { //课程列表, 按日期顺序排序
     duration:'', 视频时长，秒为单位
     isToday:（可选）。布尔值。存在这个key且值为true的时候，这节课是今天的课。
     status:'',   // played=已经练过的课； active=激活的课程； booked=预订的课程
+    isRework:'',  （可选）。布尔值。当status=booked的时候返回，为true表示本课是重复昨天的课程。
     continueTime:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
     x:'', //(可选)。active状态下才有这个值，作用参看课程Api的 course.view 部分
     replayId:'', //(可选)。在status不等于'active'的情况下，有可能返回这个值。如果返回了，就表明可以“重播”，参看course.play接口
