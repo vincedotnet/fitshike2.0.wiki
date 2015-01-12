@@ -79,6 +79,7 @@ events: { //课程交互信息。里面各类型都是可选为空的。
 }
 videoUrl: '' //视频相对地址
 playId : '' //本次播放记录ID，在course.playing中回传
+courseType: '' //视频的类型：normal test relax  , 其中test和relax类型视频播放中不出现难易选择
 ```
 
 ## 2.2 course.playing  播放中心跳 ##
