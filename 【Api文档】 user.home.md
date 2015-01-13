@@ -57,6 +57,7 @@ courses : { //课程列表, 按日期顺序排序
         id:'', //教练Id。
         userBrief:{ }  //用户数据block
         intro:'', //教练一句话简介
+        type:'', //教练类型： normal | cloud
     }
   },
   ...
