@@ -11,11 +11,14 @@ db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
 
 ============= 上面是已经done了的，下面不是 =================
 
+
    应该不用???db.calendar_date.ensureIndex({'userId':1, 'date':1}, {"background":true})
+
    应该不用???db.intent_record.ensureIndex({'userId':1}, {"background":true})
 
 
 
 ========= fitshike2_source =========
+
 ocm
 event
