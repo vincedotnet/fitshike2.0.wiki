@@ -1,0 +1,21 @@
+db.auth_self.ensureIndex({'emailLower':1}, {"background":true})
+db.auth_self.ensureIndex({'anonId':1}, {"background":true})
+db.auth_self.ensureIndex({'pwdToken':1}, {"background":true})
+db.user_info.ensureIndex({'emailLower':1}, {"background":true})
+db.user_info.ensureIndex({'name':1}, {"background":true})
+db.target_metrics.ensureIndex({'metric':1}, {"background":true})
+db.target_metrics.ensureIndex({'userId':1, 'metric':1, 'x':1}, {"background":true})
+db.feed_entry.ensureIndex({'type':1}, {"background":true})
+db.feed_entry.ensureIndex({'expire':1, 'type':1}, {"background":true})
+db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
+
+============= 上面是已经done了的，下面不是 =================
+
+   应该不用???db.calendar_date.ensureIndex({'userId':1, 'date':1}, {"background":true})
+   应该不用???db.intent_record.ensureIndex({'userId':1}, {"background":true})
+
+
+
+========= fitshike2_source =========
+ocm
+event
