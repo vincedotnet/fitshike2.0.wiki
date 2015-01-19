@@ -9,6 +9,7 @@ db.feed_entry.ensureIndex({'type':1}, {"background":true})
 db.feed_entry.ensureIndex({'expire':1, 'type':1}, {"background":true})
 db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
 
+
 ============= 上面是已经done了的，下面不是 =================
 
 
@@ -21,4 +22,5 @@ db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
 ========= fitshike2_source =========
 
 ocm
+
 event
