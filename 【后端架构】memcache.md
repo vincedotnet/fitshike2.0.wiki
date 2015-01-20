@@ -19,4 +19,4 @@
 
 IP  10.161.144.164
 
-/storage/angelhere/caches/memcached
+初始化，启动，停止脚本都在：  /storage/angelhere/caches/memcached
