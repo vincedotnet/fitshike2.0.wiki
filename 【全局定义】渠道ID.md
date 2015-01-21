@@ -27,15 +27,15 @@ iphone 自渠道 = iphone_fit_010
 
 android 自渠道 = android_fit_010
 
-腾讯 = android_fit_020
+android 腾讯 = android_fit_020
 
-360 = android_fit_060
+android 360 = android_fit_060
 
-豌豆荚 = android_fit_100
+android 豌豆荚 = android_fit_100
 
-小米 = android_fit_120
+android 小米 = android_fit_120
 
-百度 = android_fit_140
+android 百度 = android_fit_140
 
-华为 = android_fit_160
+android 华为 = android_fit_160
 
