@@ -16,7 +16,7 @@ phone: //可选。电话
 
 ### 返回值： ###
 ```
-userBrief
+{block userBrief}
 ```
 
 ## 1.2 user.setfor.calorie 提交计算卡路里所需的信息 ##
