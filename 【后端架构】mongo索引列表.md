@@ -9,6 +9,13 @@ db.feed_entry.ensureIndex({'type':1}, {"background":true})
 db.feed_entry.ensureIndex({'expire':1, 'type':1}, {"background":true})
 db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
 
+db.gym_order.ensureIndex({'gymId':1}, {"background":true})
+db.gym_order.ensureIndex({'token':1}, {"unique":true, "background":true})
+db.gym_order.ensureIndex({'consumedTime':-1}, {"background":true})
+
+db.payment_order.ensureIndex({'orderCode':1}, {"background":true})
+db.payment_order.ensureIndex({'newlyTime':-1}, {"background":true})
+db.payment_order.ensureIndex({'consumedTime':-1}, {"background":true})
 
 ============= 上面是已经done了的，下面不是 =================
 
