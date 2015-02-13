@@ -15,6 +15,10 @@ PC gm后台  =  pc_fit_002
 
 PC 自渠道  =  pc_fit_010
 
+PC 百度  =  pc_fit_100
+
+PC 广点通  =  pc_fit_110
+
 ============= IPAD =================
 
 ipad 自渠道 = ipad_fit_010
