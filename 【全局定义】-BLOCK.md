@@ -8,3 +8,22 @@
   updateDesc : [] //升级提示描述, 数组的一个元素代表描述的一行 
 }
 ```
+
+```
+{  // BLOCK gymBrief
+      id:'', 
+      name:'', //健身房名字
+	  userBrief:'', //参照user.home
+	  province:'', //所在省
+	  city:'', //所在城市
+	  area:'', //所在区域
+	  location:'', //所在省
+	  coverBig:'', //封面
+	  desc:'', //简介
+	  phone:'', //联系电话
+	  weight:'', //权重
+	  status:'', //状态
+	  longitude:'', //经度
+	  latitude:'', //纬度
+}
+```
