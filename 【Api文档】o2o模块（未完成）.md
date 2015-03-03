@@ -70,6 +70,7 @@ gymDetail :
 	  to:'', //乘车路线
 	  bulletin:'', //最新公告
 	  courseIntro:'', //课程介绍
+          detailDesc:'', //详细描述
 	  coachIntro:'', //教练介绍
 	}
 
