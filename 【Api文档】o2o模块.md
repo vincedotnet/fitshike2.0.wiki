@@ -14,13 +14,15 @@
 ```
 gymLists : 
 [
-    {BLOCK gymBrief},
+    {extends BLOCK gymBrief
+      timesConsumed: int, //本月在此健身房消费过的次数
+    },
     ...
 ]
 
-canOrder : '', //是否能下单
-accountGymStatus : '', //
-gymTimesMax : '', //
+canOrder : '', //是否能预定
+accountGymStatus : '', //用户的消费账户状态
+gymTimesMax : int, //（每间健身房）最大能消费的次数
 ```
 
 ## 1.2 gym.view 健身房详情##
