@@ -13,11 +13,11 @@
 {  // BLOCK gymBrief
       id:'', 
       name:'', //健身房名字
-	  userBrief:'', //参照user.home
+	  userBrief:{}, //block, 参照user.home
 	  province:'', //所在省
 	  city:'', //所在城市
 	  area:'', //所在区域
-	  location:'', //所在省
+	  location:'', //详细地址
 	  coverBig:'', //封面
 	  desc:'', //简介
 	  phone:'', //联系电话
