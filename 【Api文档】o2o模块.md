@@ -21,7 +21,7 @@ gymLists :
 ]
 
 canOrder : '', //是否能预定
-accountGymStatus : '', //用户的消费账户状态
+accountGymStatus : '', //用户账户状态: empty=没买过卡；active=激活可用；frozen=被冻结；expired=已过期
 gymTimesMax : int, //（每间健身房）最大能消费的次数
 ```
 
