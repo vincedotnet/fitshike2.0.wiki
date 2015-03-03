@@ -18,12 +18,23 @@
 	  city:'', //所在城市
 	  area:'', //所在区域
 	  location:'', //详细地址
-	  coverBig:'', //封面
+	  coverSmall:'', //封面小图的相对地址
 	  desc:'', //简介
 	  phone:'', //联系电话
 	  weight:'', //权重
 	  status:'', //状态
 	  longitude:'', //经度
 	  latitude:'', //纬度
+}
+```
+
+```
+{  // BLOCK gymDetail extends BLOCK gymBrief
+  coverBig:'', //封面大图的相对地址
+  to:'', //乘车路线
+  bulletin:'', //最新公告
+  courseIntro:'', //课程介绍
+  detailDesc:'', //详细描述
+  coachIntro:'', //教练介绍
 }
 ```
