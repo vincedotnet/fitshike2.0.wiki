@@ -69,7 +69,7 @@ phone: int, //（可选）手机号码，何时弹出手机号输入框参看返
 ### 返回值： ###
 ```
 result: int, // =0为成功； =1为要求输入手机号
-gymOrderBrief: //（可选），result=0时才返回。
+gymOrderBrief: {Block gymOrderBrief} , //（可选），result=0时才返回。
 phone: int, //（可选），result=0时才返回。 用户的当前手机号码
 ```
 
