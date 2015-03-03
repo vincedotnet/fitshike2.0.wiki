@@ -14,23 +14,8 @@
 ```
 gymLists : 
   [
-    {
-      id:'', 
-      name:'', //健身房名字
-	  userBrief:'', //参照user.home
-	  province:'', //所在省
-	  city:'', //所在城市
-	  area:'', //所在区域
-	  location:'', //所在省
-	  coverBig:'', //封面
-	  desc:'', //简介
-	  phone:'', //联系电话
-	  weight:'', //权重
-	  status:'', //状态
-	  longitude:'', //经度
-	  latitude:'', //纬度
-    }
-  ...
+    {BLOCK gymBrief}
+    ...
 ]
 
 canOrder : '', //是否能下单
@@ -51,29 +36,7 @@ gymTimesMax : '', //
 
 ### 返回值： ###
 ```
-gymDetail : 
-	{
-	  id:'', 
-	  name:'', //健身房名字
-	  userBrief:'', //参照user.home
-	  province:'', //所在省
-	  city:'', //所在城市
-	  area:'', //所在区域
-	  location:'', //所在省
-	  coverBig:'', //封面
-	  desc:'', //简介
-	  phone:'', //联系电话
-	  weight:'', //权重
-	  status:'', //状态
-	  longitude:'', //经度
-	  latitude:'', //纬度
-	  to:'', //乘车路线
-	  bulletin:'', //最新公告
-	  courseIntro:'', //课程介绍
-          detailDesc:'', //详细描述
-	  coachIntro:'', //教练介绍
-	}
-
+gymDetail : {BLOCK gymDetail}
 canOrder : '', //是否能下单
 accountGymStatus : '', //
 timesConsumed : ''.//
