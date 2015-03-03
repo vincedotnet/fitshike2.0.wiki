@@ -13,8 +13,8 @@
 ### 返回值： ###
 ```
 gymLists : 
-  [
-    {BLOCK gymBrief}
+[
+    {BLOCK gymBrief},
     ...
 ]
 
