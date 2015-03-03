@@ -28,7 +28,7 @@ gymTimesMax : int, //（每间健身房）最大能消费的次数
 ### 返回处理： ###
 点击“去健身”按钮的处理：
 
-  1，判断用户是否登录了，否则去注册or登录（移动端则判断是否匿名）。注意必须带上当前页的路径和参数，以便跳回。例如http://www.fitshike.com/login?goto=http%3A%2F%2Fwww.fitshike.com%2Fgym%2Fview%3FgymId%3D54dc5d08420782c00a8b4589
+  1，判断用户是否登录了，否则去注册or登录（移动端则判断是否匿名）。注意所有端都必须带上当前页的路径和参数，以便跳回。例如http://www.fitshike.com/login?goto=http%3A%2F%2Fwww.fitshike.com%2Fgym%2Fview%3FgymId%3D54dc5d08420782c00a8b4589
 
   2，如果canOrder=true, 则请求account.gymorder.make； 否则根据accountGymStatus的各种状态来给出交互信息。（具体再定）
 
