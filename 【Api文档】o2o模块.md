@@ -1,5 +1,5 @@
 # 1, 健身房列表及详情 #
-## 1.1 pages.gym 页面##
+## 1.1 pages.gym 健身房列表##
 
 ### 请求url： ###
 
@@ -23,7 +23,7 @@ accountGymStatus : '', //
 gymTimesMax : '', //
 ```
 
-## 1.2 gym.view 页面##
+## 1.2 gym.view 健身房详情##
 
 ### 请求url： ###
 
