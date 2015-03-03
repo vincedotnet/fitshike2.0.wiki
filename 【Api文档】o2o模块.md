@@ -3,7 +3,7 @@
 
 ### 请求url： ###
 
-`/pages/pages`
+`/pages/gym`
 
 ### 传参： ###
 ```
