@@ -44,10 +44,10 @@ gymTimesMax : int, //（每间健身房）最大能消费的次数
 ### 返回值： ###
 ```
 gymDetail : {BLOCK gymDetail}
-canOrder : '', //是否能下单
-accountGymStatus : '', //
-timesConsumed : ''.//
-gymTimesMax : '', //
+canOrder : '', //同pages.gym
+accountGymStatus : '', //同pages.gym
+timesConsumed : int, //本月在此健身房消费过的次数
+gymTimesMax : '', //同pages.gym
 ```
 
 # 2, 使用消费码 #
