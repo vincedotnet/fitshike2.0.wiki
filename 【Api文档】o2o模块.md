@@ -80,4 +80,4 @@ result=1的处理：
 
   如果用户点击“确定”按钮，先检查手机号码是否为数字，不是数字则提示，如果是数字就设置phone的值并再次请求本api。
 
-result=0的处理： 根据gymOrderBrief的isNew的值，来给出不同的成功提示。
+result=0的处理： 根据gymOrderBrief的isNew和phone的值，来给出不同的成功提示。
