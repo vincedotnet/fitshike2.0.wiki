@@ -38,3 +38,16 @@
   coachIntro:'', //教练介绍
 }
 ```
+
+
+```
+{  // BLOCK gymOrderBrief
+  userBrief:{} //block, 参照user.home
+  status:'' //newly=可使用状态，  consumed=已消费。
+  gymBrief:{} //（可选，status=consumed下才有）block, 参照BLOCK gymBrief
+  isNew:boolean //该消费码是否是第一次生成
+  newlyTime:int //生成时间
+  expiredStr:'' //过期时间文字，给前端用来组装提示信息。 比如'2015/03/03 24:00:00'
+  consumedTime:int //消费时间
+}
+```
