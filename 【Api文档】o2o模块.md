@@ -70,7 +70,7 @@ phone: int, //（可选）手机号码，何时弹出手机号输入框参看返
 ```
 result: int, // =0为成功； =1为要求输入手机号
 gymOrderBrief: {Block gymOrderBrief} , //（可选），result=0时才返回。
-phone: int, //（可选），result=0时才返回。 用户的当前手机号码
+sentPhone: int, //（可选），成功生成了消费码并且发送过给用户手机才返回
 ```
 
 ### 返回处理： ###
@@ -80,4 +80,4 @@ result=1的处理：
 
   如果用户点击“确定”按钮，先检查手机号码是否为数字，不是数字则提示，如果是数字就设置phone的值并再次请求本api。
 
-result=0的处理： 根据gymOrderBrief的isNew和phone的值，来给出不同的成功提示（isNew=true并且phone不为空的时候，提示里面加上“留意手机158xxxxx的短信”之类的字句）。
+result=0的处理： 根据返回值，来给出不同的成功提示（sentPhone不为空的时候，提示里面加上“留意手机158xxxxx的短信”之类的字句）。
