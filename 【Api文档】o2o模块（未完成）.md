@@ -67,6 +67,10 @@ gymDetail :
 	  status:'', //状态
 	  longitude:'', //经度
 	  latitude:'', //纬度
+	  to:'', //乘车路线
+	  bulletin:'', //最新公告
+	  courseIntro:'', //课程介绍
+	  coachIntro:'', //教练介绍
 	}
 
 canOrder : '', //是否能下单
