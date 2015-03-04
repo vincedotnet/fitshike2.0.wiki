@@ -59,6 +59,7 @@ POST  {
   pwd:'****', 
   year:出生年份,  
   gender:''性别,
+  weight:int 体重,
   anonId:'' //如果之前是匿名用户，现在转正，就传。
 }
 ```
