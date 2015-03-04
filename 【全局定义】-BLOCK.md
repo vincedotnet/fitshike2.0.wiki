@@ -13,6 +13,7 @@
 {  // BLOCK gymBrief
       id:'', 
       name:'', //健身房名字
+      type:'', //健身房类型，健身房or工作室or其他
 	  userBrief:{}, //block, 参照user.home
 	  province:'', //所在省
 	  city:'', //所在城市
@@ -23,6 +24,7 @@
 	  phone:'', //联系电话
 	  weight:'', //权重
 	  status:'', //状态
+          courseClass:[], //健身房的课程，为数组,结构['yoga'=>1,'plati'=>1,...]
 	  longitude:'', //经度
 	  latitude:'', //纬度
 }
