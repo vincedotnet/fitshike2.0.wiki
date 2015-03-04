@@ -51,7 +51,6 @@
   newlyTime:int //生成时间
   expiredStr:'' //过期时间文字，给前端用来组装提示信息。 比如'2015/03/03 24:00:00'
   consumedTime:int //消费时间
-  token:''  //消费码
 }
 ```
 
