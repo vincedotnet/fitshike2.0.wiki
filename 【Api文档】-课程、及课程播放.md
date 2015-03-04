@@ -1,4 +1,23 @@
 # 1.课程详细页 API #
+## 1.0 course.lists 课程库 ##
+
+### 请求url： ###
+
+`/course/lists`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+courses : [
+  {Block coursBrief},
+  ...
+]
+```
+
 ## 1.1 course.view 页面 ##
 
 ### 特殊说明！ ###
