@@ -69,8 +69,11 @@ phone: int, //（可选）手机号码，何时弹出手机号输入框参看返
 
 ### 返回值： ###
 ```
-result: int, // =0为成功； =1为要求输入手机号
-gymOrderBrief: {Block gymOrderBrief} , //（可选），result=0时才返回。
+result: int, // =0为成功； =1为要求输入手机号 
+gymOrderBrief: {extends Block gymOrderBrief   //（可选），result=0时才返回。
+  ...,
+  token: '' //消费码
+} , 
 sentPhone: int, //（可选），成功生成了消费码并且发送过给用户手机才返回
 ```
 
