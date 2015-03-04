@@ -50,7 +50,7 @@ gymTimesMax : int, //（每间健身房）最大能消费的次数
 gymDetail : {BLOCK gymDetail}
 canOrder : '', //同pages.gym
 accountGymStatus : '', //同pages.gym
-timesConsumed : int, //本月在此健身房消费过的次数
+timesConsumed : int, //同pages.gym
 gymTimesMax : '', //同pages.gym
 ```
 
