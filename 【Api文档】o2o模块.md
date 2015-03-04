@@ -15,7 +15,7 @@
 gymLists : 
 [
     {extends BLOCK gymBrief
-      timesConsumed: int, //本月在此健身房消费过的次数
+      timesConsumed: int, //（可选）。 canOrder=true的时候才返回。本月在此健身房消费过的次数
     },
     ...
 ]
