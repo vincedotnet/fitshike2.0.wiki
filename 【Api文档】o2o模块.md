@@ -76,6 +76,7 @@ gymOrderBrief: {extends Block gymOrderBrief   //（可选），result=0时才返
   token: '' //消费码
 } , 
 sentPhone: int, //（可选），成功生成了消费码并且发送过给用户手机才返回
+gymId: '' //原样返回
 ```
 
 ### 返回处理： ###
