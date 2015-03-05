@@ -62,7 +62,7 @@ continueTime = false or str //续播的锚点秒数。如果非false，则可以
   birthType:参见course.view说明, 
   birthId:参见course.view说明, 
   x:参见course.view说明, 
-  type:'start'=从头开始播放； 'continue'=继续上次进度播放； 'replay'=重播
+  type:'preview'=预览; 'start'=从头开始播放； 'continue'=继续上次进度播放； 'replay'=重播
   replayId:把server之前返回的replayId传给server，同时type必须=='replay'
 }
 ```
@@ -98,7 +98,7 @@ events: { //课程交互信息。里面各类型都是可选为空的。
   }, ...]
 }
 videoUrl: '' //视频相对地址
-playId : '' //本次播放记录ID，在course.playing中回传
+playId : '' //本次播放记录ID，在course.playing中回传。如果播放类型是'preview'，则这里返回的是空字符串
 courseType: '' //视频的类型：normal test relax  , 其中test和relax类型视频播放中不出现难易选择
 ```
 
