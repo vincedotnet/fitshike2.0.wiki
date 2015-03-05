@@ -63,6 +63,7 @@ gymTimesMax : '', //同pages.gym
 
 ### 传参： ###
 ```
+gymId: ''  //健身房ID
 withPhone: int, //默认都=1，只有当用户明确点击了“暂不输入手机号”时才设置为0
 phone: int, //（可选）手机号码，何时弹出手机号输入框参看返回值result
 ```
