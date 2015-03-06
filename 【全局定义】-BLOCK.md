@@ -14,7 +14,6 @@
       id:'', 
       name:'', //健身房名字
       type:'', //健身房类型，健身房or工作室or其他
-	  userBrief:{}, //block, 参照user.home
 	  province:'', //所在省
 	  city:'', //所在城市
 	  area:'', //所在区域
@@ -53,6 +52,18 @@
   consumedTime:int //消费时间
 }
 ```
+
+```
+{  // BLOCK courseTiny
+    id:'',
+    title:'',   
+    level:'',  //难易度标识      
+    bigGoal:'',     //课程分类标识
+    bigGoalName:'',     //课程分类名称
+    coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
+    type:'', //类型.  normal=普通， test=体侧， relax=拉伸。
+}
+```  
 
 ```
 {  // BLOCK courseBrief
