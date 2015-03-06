@@ -17,6 +17,7 @@
 	  province:'', //所在省
 	  city:'', //所在城市
 	  area:'', //所在区域
+          areaId:'', //所在区域id
 	  location:'', //详细地址
 	  coverSmall:'', //封面小图的相对地址
 	  desc:'', //简介
