@@ -60,6 +60,7 @@
     level:'',  //难易度标识      
     bigGoal:'',     //课程分类标识
     bigGoalName:'',     //课程分类名称
+    duration:'', 视频时长，秒为单位
     coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
     type:'', //类型.  normal=普通， test=体侧， relax=拉伸。
 }
