@@ -13,7 +13,7 @@
 ### 返回值： ###
 ```
 courses : [
-  {Block coursBrief},
+  {Block coursTiny},
   ...
 ]
 ```
