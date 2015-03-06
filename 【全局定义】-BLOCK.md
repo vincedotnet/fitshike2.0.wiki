@@ -24,7 +24,7 @@
 	  phone:'', //联系电话
 	  weight:'', //权重
 	  status:'', //状态
-      courseClassification:[], //健身房的课程分类，为数组,结构['yoga'=>'瑜伽','plati'=>'普拉提',...]
+      courseClassification:{}, //健身房的课程分类，为数组,结构{'yoga'=>'瑜伽','plati'=>'普拉提',...}
 	  longitude:'', //经度
 	  latitude:'', //纬度
 }
