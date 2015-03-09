@@ -51,6 +51,8 @@ canOrder : '', //同pages.gym
 accountGymStatus : '', //同pages.gym
 timesConsumed : int, //同pages.gym
 gymTimesMax : '', //同pages.gym
+birthType:'' //用来评论和点赞
+birthId:'' //用来评论和点赞
 ```
 
 # 2, 使用消费码 #
