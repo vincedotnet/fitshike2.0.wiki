@@ -64,6 +64,10 @@ comments : {
     atId:'' //可选。 父评论的用户ID。
     atName:'' //可选。 父评论的用户名
     postTime:'' //评论时间戳。
+    photos:[ //图片数组，都会返回，但只有一级评论才需要处理。
+      {'small'=>'', 'big'=>''},   //small是略缩图地址，big是大图地址，只有点击略缩图后才应该download大图
+      ...
+    ]
     descentTotal:int  //二级评论的总数
     descents:{ //二级评论的列表。数据和一级评论一样（没有descents。）。client判断 数组长度<descentTotal 的时候，显示"更多评论"的链接，点击后请求comment.descents接口。
      [
