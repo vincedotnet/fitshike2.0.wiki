@@ -36,8 +36,10 @@
   coverBig:'', //封面大图的相对地址
   to:'', //乘车路线
   bulletin:'', //最新公告
-  courseIntro:'', //课程介绍
-  detailDesc:'', //详细描述
+  courseIntro:'', //课程介绍(图片相对地址)
+  templateId:'', //详细描述的模板Id
+  template:{}, //详细描述的模板内容，结构{"1":"demo1","2":"demo2","3":"demo3"}
+  detailDesc:'', //详细描述（待删除，修改为模板template）
   coachIntro:'', //教练介绍
 }
 ```
