@@ -54,6 +54,7 @@ gymTimesMax : '', //同pages.gym
 birthType:'' //用来评论和点赞
 birthId:'' //用来评论和点赞
 canLike :boolean, //当前用户可以点赞
+liked :boolean, //为true则点亮赞图标
 ```
 
 # 2, 使用消费码 #
