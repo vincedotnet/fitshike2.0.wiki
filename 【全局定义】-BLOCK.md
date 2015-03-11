@@ -27,7 +27,7 @@
       courseClassification:{}, //健身房的课程分类，为对象,结构{'yoga'=>'瑜伽','plati'=>'普拉提',...}
 	  longitude:'', //经度
 	  latitude:'', //纬度
-          likedTotal:int, //被赞总次数                      
+          likedNum:int, //被赞总次数                      
 }
 ```
 
