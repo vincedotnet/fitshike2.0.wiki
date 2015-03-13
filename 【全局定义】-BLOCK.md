@@ -36,7 +36,7 @@
   coverBig:'', //封面大图的相对地址
   to:'', //乘车路线
   bulletin:'', //最新公告
-  courseIntro:'', //课程介绍(可以是html)
+  courseDetail:'', //课程表(依据模板来生成。为html)
   schedule:'', //课程表（图片相对地址）
   detailDesc:'', //详细描述（依据模板来生成。为html）
   coachIntro:'', //教练介绍
