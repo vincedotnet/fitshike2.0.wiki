@@ -86,3 +86,9 @@ result=1的处理：
   如果用户点击“确定”按钮，先检查手机号码是否为数字，不是数字则提示，如果是数字就设置phone的值并再次请求本api。
 
 result=0的处理： 把successMsg直接渲染出来。
+
+result=2：empty
+
+result=3:expired
+
+result=4:fronzen
