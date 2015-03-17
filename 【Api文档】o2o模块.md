@@ -87,8 +87,8 @@ result=1的处理：
 
 result=0的处理： 把successMsg直接渲染出来。
 
-result=2：empty
+result=2:empty
 
 result=3:expired
 
-result=4:fronzen
+result=4:frozen
