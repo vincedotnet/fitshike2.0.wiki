@@ -101,7 +101,7 @@ userBrief : {
   id : '', //用户ID
   name : '', //用户name
   avatarUrl : '', //空字符串或者用户头像url
-  phone:'' //手机号码字符串（带*号）
+  phone:'' //手机号码字符串（带*号）。如果是空串，则表明未保存过手机号码。
   isAnon: boolean, //true表示这是个匿名用户
   account:{
      status:'' //用户一卡通权限的状态值：active=激活中，frozen=冻结，expired=过期， empty=无权限
