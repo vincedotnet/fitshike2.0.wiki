@@ -104,7 +104,7 @@ userBrief : {
   isAnon: boolean, //true表示这是个匿名用户
   account:{
      status:'' //用户一卡通权限的状态值：active=激活中，frozen=冻结，expired=过期， empty=无权限
-     expire:int //用户一卡通权限的过期时间，如果状态不是active就不应该使用这个值
+     expire:'' //用户一卡通权限的过期时间显示字符串，如果状态不是active就不应该使用这个值
   }
 }
 ```
