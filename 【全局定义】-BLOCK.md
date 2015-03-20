@@ -16,7 +16,7 @@
       type:'', //健身房类型，健身房or工作室or其他
 	  province:'', //所在省
 	  city:'', //所在城市
-	  cityId:'', //所在城市Id
+	  searchCityId:'', //用于查询的城市Id，如果是直辖市 就是省id
 	  area:'', //所在区域
       areaId:'', //所在区域id
 	  location:'', //详细地址
