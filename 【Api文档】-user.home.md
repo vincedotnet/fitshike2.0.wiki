@@ -69,7 +69,7 @@ recordBrief: { //false or object. 如果flowFlags.noIntent有值且==true，返�
 }
 ```
 
-## 1.2 新版(2.4er.home 页面 ##
+## 1.2 新版(2.4)user.home 页面 ##
 
 ### 特殊说明！ ###
 一，用户没有在进行播放视频等操作的话，client端每两个小时刷新一次页面
