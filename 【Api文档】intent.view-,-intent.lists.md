@@ -81,3 +81,25 @@ intents : [ //目标记录列表，按照时间降序排列
 detail :  //详情
 
 ```
+
+
+## 1.4 intent.schedule 页面  ##
+
+### 请求url： ###
+
+`/intent/schedule`
+
+### 传参： ###
+```
+{id:'目标id'}
+```
+
+### 返回值： ###
+```
+schedule:  [
+  {Block:schItemBrief},
+  ...
+]
+birthType:str  //
+birthId:str  //
+```
