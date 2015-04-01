@@ -31,7 +31,7 @@ client端每两个小时刷新一次页面
 ```
 id:课程id
 birthType:(可选)。指定播放原因的时候需要用到
-stageId:（可先）。如果是训练计划点进来的就要传birthType和stageId
+stageId:（可选）。如果是训练计划点进来的就要传birthType和stageId
 ```
 
 ### 返回值： ###
