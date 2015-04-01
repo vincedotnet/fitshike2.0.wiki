@@ -94,3 +94,14 @@
     }
 }
 ```  
+
+```
+{  // BLOCK schItemBrief
+  courseTiny:{} //block courseTiny
+  stageId:str  //训练计划的关卡ID
+  played:int  //=0未完成；=1完成过
+  date:int  //日期
+  weekCount:int  //第几周
+  ext:{}
+}
+```
