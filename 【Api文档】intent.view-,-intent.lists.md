@@ -101,5 +101,4 @@ schedule:  [
   ...
 ]
 birthType:str  //点击日历每个元素进入course.view的时候，把birthType和该schItemBrief的stageId也传过去。
-birthId:str  //
 ```
