@@ -105,3 +105,19 @@
   ext:{}
 }
 ```
+
+
+```
+{  // BLOCK userStatusBrief
+  playTimes:int //训练次数
+  playDuration:int  //训练总时长（秒）
+  playCalorie:int  //训练总热量
+  calorieLv:{
+    lv:int  //热量等级
+    name:str  //等级名称
+    pic:str  //等级图片相对地址
+    percent:int  //升级进度百分比
+  }
+  ext:{}
+}
+```
