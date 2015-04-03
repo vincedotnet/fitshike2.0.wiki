@@ -135,4 +135,6 @@ recordBrief: { //false or object. 如果flowFlags.noIntent有值且==true，返�
                  //返回的object数据参见intent.lists里面的每一个对象的格式。
   ...
 }
+
+userStatusBrief:{Block:userStatusBrief}
 ```
