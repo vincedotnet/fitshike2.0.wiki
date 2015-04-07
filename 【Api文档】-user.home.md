@@ -117,7 +117,8 @@ courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版�
     place:'',  //场地标识 
     placeName:'',  //场地名称 
     duration:'', 视频时长，秒为单位
-    isToday:boolean //【新版】值为true的时候，这节课是今天(当前)的课。
+    isToday:boolean //【新版】值为true的时候，这节课是今天的课。
+    isCurrent:boolean //【新版】值为true的时候，这节课是当前的课。(比如传了stageId过来的情况)
     continueTime:false or str, //【新版】非false的时候起效，作用参看课程Api的 course.view 部分
     x:str,  //【新版】作用参看课程Api的 course.view 部分
     replayId:'', //【新版】如果此值不为空字符串，就表明可以“重播”，参看course.play接口
