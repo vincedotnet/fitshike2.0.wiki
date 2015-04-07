@@ -106,9 +106,17 @@
 }
 ```
 
+```
+{  // BLOCK userTiny
+  id:str  //用户id
+  name:str  //名字
+  avatarUrl:str  //头像相对url
+}
+```
 
 ```
 {  // BLOCK userStatusBrief
+  userTiny:{Block userTiny}
   playTimes:int //训练次数
   playDuration:int  //训练总时长（秒）
   playCalorie:int  //训练总热量
