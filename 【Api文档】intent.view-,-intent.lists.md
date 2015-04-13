@@ -41,11 +41,7 @@ birthId : '', //请求comment
 ```
 intents : [ //目标记录列表，按照时间降序排列
   {
-	sourceIntent ：{
-						id:'', 
-	    				title:'',  
-	    				coverSmallUrl:'', //封面小图
-					}
+	sourceIntent ：{Block intentBrief}
 
 
     id:'',//目标记录的ID
