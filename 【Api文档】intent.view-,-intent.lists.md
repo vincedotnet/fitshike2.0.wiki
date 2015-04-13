@@ -87,14 +87,35 @@ detail :  //详情
 
 ### 传参： ###
 ```
-{id:'目标id'}
+{id:'intentRecord id，用户训练计划记录ID'}
 ```
 
 ### 返回值： ###
 ```
+recordBrief : {Block recordBrief}
 schedule:  [
   {Block:schItemBrief},
   ...
 ]
 birthType:str  //点击日历每个元素进入course.view的时候，把birthType和该schItemBrief的stageId也传过去。
+```
+
+## 1.5 intent.album 页面  ##
+
+### 请求url： ###
+
+`/intent/album`
+
+### 传参： ###
+```
+{id:'intentSource id，训练计划ID'}
+```
+
+### 返回值： ###
+```
+intentBrief : {Block recordBrief}
+courses:  [
+  {Block courseTiny},
+  ...
+]
 ```
