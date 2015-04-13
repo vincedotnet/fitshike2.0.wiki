@@ -40,18 +40,7 @@ birthId : '', //请求comment
 ### 返回值： ###
 ```
 intents : [ //目标记录列表，按照时间降序排列
-  {
-	sourceIntent ：{Block intentBrief}
-
-
-    id:'',//目标记录的ID
-    start:'', //训练计划开始时间
-    end:'', //训练计划结束时间
-    passedNum:int, //完成训练的次数
-    percent:int, //完成训练的百分比
-    totalCalorie, //总计燃烧的卡路里
-    status : '' //状态码，10代表选择了训练计划，但是没有参与任何课程，20代表正在进行还有课程没训练完，30代表完成课程但是没有提交after,40代表完成并且提交了after
- },
+  {Block recordBrief},
   ...
 ]
 ```
