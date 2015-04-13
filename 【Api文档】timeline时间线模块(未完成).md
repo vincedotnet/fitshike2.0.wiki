@@ -193,7 +193,7 @@ entryId:'', //发布的时间线的id
 
 无
 
-## 1.7 timeline.like 点赞时间戳#
+## 1.7 timeline.like 点赞时间线#
 
 ### 请求url： ###
 
@@ -219,3 +219,26 @@ likedUser:[
 
 无
 
+## 1.7 timeline.recommend 推荐用户列表#
+
+### 请求url： ###
+
+`/timeline/recommend`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+list:[
+        {BlockUser userTiny}
+        ...
+    ]
+
+```
+
+### 返回处理： ###
+
+无
