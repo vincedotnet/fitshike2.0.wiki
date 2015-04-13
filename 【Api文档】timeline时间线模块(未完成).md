@@ -8,7 +8,7 @@
 ### 传参： ###
 ```
 {
-    page: '' //分页的页面
+    page: int //分页的页数
 }
 ```
 
@@ -17,26 +17,26 @@
 list: 
 [
     {
-        id:'', //时间线id
+        id:str, //时间线id
         ct:int ,//时间线发布时间
         userTiny:{extends BLOCK userTiny} ,//发布用户简略信息
-        birthType:'',
-        birthId:'', //和birthType一起，用于评论时间线。
-        type:'', //时间线类型。现在有四种。{user:'用户手动发送的时间线',intentend:'训练计划结束',intentrecord;'开始新的训练计划',intentendcourse:'结束训练计划课程'}
+        birthType:str,
+        birthId:str, //和birthType一起，用于评论时间线。
+        type:str, //时间线类型。现在有四种。{user:'用户手动发送的时间线',intentend:'训练计划结束',intentrecord;'开始新的训练计划',intentendcourse:'结束训练计划课程'}
         content:[
-            text:'',//时间线的文字内容，可能为空。
+            text:str,//时间线的文字内容，可能为空。
             photos:[ //图片数组，都会返回，但只有一级评论才需要处理。
               {  //small是略缩图地址，big是大图地址，只有点击略缩图后才应该download大图
-                 'small'=>'', 
-                 'big'=>''
+                 'small'=>str, 
+                 'big'=>str
                },   
               ...
             ],
             attach:{},//附加数据（如果非用户(type=='user')触发的时间线就会有附加数据。）
         ], 
         likedNum:int, //点赞的用户数目
-        isLiked:boolean, //是否点赞了。用户控制心的显示
-        likedUser:[
+        isLiked:boolean, //是否点赞了。用于控制心的显示
+        likedUser:[//点赞用户列表
             {
                 extends BLOCK userTiny
             }
@@ -46,7 +46,7 @@ list:
     ...
 ]
 
-totalPage:'',//总页数
+totalPage:str,//总页数
 ```
 
 ### 返回处理： ###
