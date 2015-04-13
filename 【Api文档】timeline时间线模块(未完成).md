@@ -51,6 +51,8 @@ totalPage:'',//总页数
 
 ### 返回处理： ###
 返回值 `content` 的处理：主要依据时间线的 `type` 来处理。
+
 如果type=='user',读取`content`中的`text`和`photos`
+
 如果type!='user' 就需要读取`content`中的`attach`的数据。
 
