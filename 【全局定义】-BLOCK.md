@@ -133,7 +133,7 @@
 ```
 {  // BLOCK timelineBrief
   id:str, //时间线id
-  ct:int ,//时间线发布时间
+  ct:int ,//时间线发布时间戳
   userTiny:{extends BLOCK userTiny} ,//发布用户简略信息
   birthType:str,
   birthId:str, //和birthType一起，用于评论时间线。
