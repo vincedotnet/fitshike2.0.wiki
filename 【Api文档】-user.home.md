@@ -96,6 +96,11 @@ flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的�
   promptYear, //(可选)。true表示需要建议用户填出生年份
 }
 
+intents:[ //训练计划列表。当flowFlags.noIntent=true并且是移动端的时候才会返回
+  {Block intentBrief},
+  ...
+]
+
 commentBirthType : '' //参看评论Api文档，此值作为'birthType', courses里面每节课的id作为'birthId'，即可使用评论Api
 birthType : '' //作用参看课程Api的 course.view 部分
 birthId : '' //false or str , 作用参看课程Api的 course.view 部分
