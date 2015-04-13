@@ -15,10 +15,20 @@ db.gym_order.ensureIndex({'consumedTime':-1}, {"background":true})
 
 db.gym_info.ensureIndex({'weight':-1}, {"background":true})
 db.gym_info.ensureIndex({'ct':-1}, {"background":true})
+db.gym_info.ensureIndex({'searchCityId':1}, {"background":true})
 
 db.payment_order.ensureIndex({'orderCode':1}, {"background":true})
 db.payment_order.ensureIndex({'newlyTime':-1}, {"background":true})
 db.payment_order.ensureIndex({'consumedTime':-1}, {"background":true})
+
+db.timeline_entry.ensureIndex({'userId':1}, {"background":true})
+
+db.gym_card_pool.ensureIndex({'cardNo':1}, {"background":true})
+db.gym_card_pool.ensureIndex({'batchId':1}, {"background":true})
+db.gym_card_pool.ensureIndex({'giveOut':1}, {"background":true})
+
+db.event_hongbao.ensureIndex({'record':1}, {"background":true})
+db.event_hongbao.ensureIndex({'phone':1}, {"background":true})
 
 ============= 上面是已经done了的，下面不是 =================
 
