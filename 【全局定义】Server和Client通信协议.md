@@ -19,7 +19,7 @@
 
 # response
 
-首先，把server响应回来的cookie给替换到本地（对移动端来说，就是做到和浏览量对cookie的处理一致）。
+首先，把server响应回来的cookie给替换到本地（对移动端来说，就是做到和浏览器对cookie的处理一致）。
 
 SERVER接收到字段of = 'json'的请求时，会有如下格式的返回
 
