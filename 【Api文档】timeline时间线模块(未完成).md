@@ -16,32 +16,7 @@
 ```
 list: 
 [
-    {
-        id:str, //时间线id
-        ct:int ,//时间线发布时间
-        userTiny:{extends BLOCK userTiny} ,//发布用户简略信息
-        birthType:str,
-        birthId:str, //和birthType一起，用于评论时间线。
-        type:str, //时间线类型。现在有四种。{user:'用户手动发送的时间线',intentend:'训练计划结束',intentrecord;'开始新的训练计划',intentendcourse:'结束训练计划课程'}
-        content:[
-            text:str,//时间线的文字内容，可能为空。
-            photos:[ //图片数组，都会返回，但只有一级评论才需要处理。
-              {  //small是略缩图地址，big是大图地址，只有点击略缩图后才应该download大图
-                 'small'=>str, 
-                 'big'=>str
-               },   
-              ...
-            ],
-            attach:{},//附加数据（如果非用户(type=='user')触发的时间线就会有附加数据。）
-        ], 
-        likedNum:int, //点赞的用户数目
-        isLiked:boolean, //是否点赞了。用于控制心的显示
-        likedUser:[//点赞用户列表
-            {
-                extends BLOCK userTiny
-            }
-            ...
-        ]
+    {extends BLOCK timelineBrief
     },
     ...
 ]
@@ -52,7 +27,195 @@ totalPage:str,//总页数
 ### 返回处理： ###
 返回值 `content` 的处理：主要依据时间线的 `type` 来处理。
 
-如果type=='user',读取`content`中的`text`和`photos`
+如果type=='user',只需读取`content`中的`text`和`photos`
 
-如果type!='user' 就需要读取`content`中的`attach`的数据。
+如果type!='user' 还需要读取`content`中的`attach`的数据。
+
+attach的数据。
+
+如果type=='intent' 或者 type=='intentrecord' 那么attach的数据为 attach:{BlockIntent recordBrief}
+
+如果type=='intentendcourse' 那么attach的数据为attach:{BlockCourse withPlayDetail}
+
+## 1.2 timeline.outbox 用户个人时间线列表##
+
+### 请求url： ###
+
+`/timeline/outbox`
+
+### 传参： ###
+```
+{
+    page: int //分页的页数
+    userId:str //用户id ,可选。
+}
+```
+
+### 返回值： ###
+```
+list: 
+[
+    {extends BLOCK timelineBrief
+    },
+    ...
+]
+isMe:boolean,//是否是本人发的时间线。
+userStatusBrief:{Block_User statusBrief},
+totalPage:str,//总页数
+```
+
+### 返回处理： ###
+
+参照 timeline.inbox
+
+## 1.3 timeline.view 查看单条时间线##
+
+### 请求url： ###
+
+`/timeline/view`
+
+### 传参： ###
+```
+{
+    id: str, //时间线id
+}
+```
+
+### 返回值： ###
+```
+list: 
+[
+    {extends BLOCK timelineBrief
+    },
+    ...
+]
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.4 timeline.post 发布时间线##
+
+### 请求url： ###
+
+`/timeline/post`
+
+### 传参： ###
+```
+{
+    text: str, //时间内容文本
+    photo_1:'', //上传的图片id,可选。图片的上传参照`评论模块`特殊说明！！
+    photo_2:'', //上传的图片id,可选。
+    photo_3:'', //上传的图片id,可选。
+    photo_4:'', //上传的图片id,可选。
+    photo_5:'', //上传的图片id,可选。
+}
+```
+
+### 返回值： ###
+```
+entryId:'', //发布的时间线的id
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.5 timeline.delete 删除时间线##
+
+### 请求url： ###
+
+`/timeline/delete`
+
+### 传参： ###
+```
+{
+    id: str, //要删除的时间线id
+}
+```
+
+### 返回值： ###
+```
+无
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.6 timeline.follow 关注用户#
+
+### 请求url： ###
+
+`/timeline/follow`
+
+### 传参： ###
+```
+{
+    userId: str, //要关注的用户id
+}
+```
+
+### 返回值： ###
+```
+无
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.6 timeline.unfollow 取消关注用户#
+
+### 请求url： ###
+
+`/timeline/unfollow`
+
+### 传参： ###
+```
+{
+    userId: str, //要取消关注的用户id
+}
+```
+
+### 返回值： ###
+```
+无
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.7 timeline.like 点赞时间戳#
+
+### 请求url： ###
+
+`/timeline/like`
+
+### 传参： ###
+```
+{
+    id: str, //时间戳id
+}
+```
+
+### 返回值： ###
+```
+likedUser:[
+        {BlockUser userTiny}
+        ...
+    ]
+
+```
+
+### 返回处理： ###
+
+无
 
