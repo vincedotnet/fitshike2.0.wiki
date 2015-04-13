@@ -1,4 +1,15 @@
 ```
+{  // BLOCK intentBrief
+    id:str  //训练计划id
+    title:str  //  
+    coverSmallUrl:str  //封面小图
+    preview:str  //10秒钟预览视频地址（绝对地址）
+    intro:str  //训练计划一句话简介
+    days:int  //训练总天数
+}
+```
+
+```
 {  // BLOCK packageBrief
   verCode : int //包的version code 
   verName : str //包的version name 
