@@ -13,13 +13,7 @@
 ### 返回值： ###
 ```
 intents : [ //目标列表
-  {
-    id:'', 
-    title:'',  
-    coverSmallUrl:'', //封面小图
-    preview:'', //10秒钟预览视频地址（绝对地址）
-    intro:'', //训练计划一句话简介
-  },
+  {Block intentBrief},
   ...
 ]
 
