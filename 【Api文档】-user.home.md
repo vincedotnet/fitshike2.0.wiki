@@ -84,7 +84,7 @@ recordBrief: { //false or object. 如果flowFlags.noIntent有值且==true，返�
 
 ### 传参： ###
 ```
-stageId: //（可选）。指定训练计划的当前课程是哪节。
+stageId: //【新版】（可选）。指定训练计划的当前课程是哪节。
 ```
 
 ### 返回值： ###
