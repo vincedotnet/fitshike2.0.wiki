@@ -102,7 +102,7 @@ birthType:str  //点击日历每个元素进入course.view的时候，把birthTy
 
 ### 返回值： ###
 ```
-intentBrief : {Block recordBrief}
+intentBrief : {Block intentBrief}
 courses:  [
   {Block courseTiny},
   ...
