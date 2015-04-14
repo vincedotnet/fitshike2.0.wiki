@@ -137,10 +137,7 @@ courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版�
   ...
 ]
 
-recordBrief: { //false or object. 如果flowFlags.noIntent有值且==true，返回FALSE。否则返回当前目标记录的数据。
-                 //返回的object数据参见intent.lists里面的每一个对象的格式。
-  ...
-}
+recordBrief: {Block recordBrief} //当flowFlags.noIntent为FALSE的时候返回此object。
 
 userStatusBrief:{Block:userStatusBrief}
 ```
