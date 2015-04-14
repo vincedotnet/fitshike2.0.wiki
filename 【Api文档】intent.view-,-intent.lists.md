@@ -12,16 +12,7 @@
 
 ### 返回值： ###
 ```
-intentDetail : 
-  {
-    id:'', 
-    title:'',  
-    coverSmallUrl:'', //封面小图
-    preview:'', //10秒钟预览视频（绝对地址）
-    detail:'', //图文简介
-    coverBigUrl:'' //封面大图
-  }
-
+intentDetail : {Block intentDetail}
 birthType : '', //请求comment
 birthId : '', //请求comment
 ```
@@ -81,6 +72,7 @@ detail :  //详情
 
 ### 返回值： ###
 ```
+intentDetail : {Block intentDetail}
 recordBrief : {Block recordBrief}
 schedule:  [
   {Block:schItemBrief},
@@ -102,7 +94,7 @@ birthType:str  //点击日历每个元素进入course.view的时候，把birthTy
 
 ### 返回值： ###
 ```
-intentBrief : {Block intentBrief}
+intentDetail : {Block intentDetail}
 courses:  [
   {Block courseTiny},
   ...
