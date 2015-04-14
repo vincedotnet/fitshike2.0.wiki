@@ -10,6 +10,14 @@
 ```
 
 ```
+{  // BLOCK intentDetail extends BLOCK intentBrief
+   detail:str  //详细描述
+   coverBigUrl:str  //封面大图相对地址
+   bgHugeUrl:str  //背景巨图相对地址
+}
+```
+
+```
 {  // BLOCK recordBrief
 	sourceIntent ：{Block intentBrief}
 
