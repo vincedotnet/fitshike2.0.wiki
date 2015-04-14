@@ -90,10 +90,10 @@ stageId: //（可选）。指定训练计划的当前课程是哪节。
 ### 返回值： ###
 ```
 flowFlags : { //本页面有多种状态，显示哪种状态依据flowFlags的键值而定。
-  noIntent:boolean, //(可选)。true表示没有任何目标
-  promptWeight, //(可选)。true表示需要建议用户填体重
-  promptGender, //(可选)。true表示需要建议用户填性别
-  promptYear, //(可选)。true表示需要建议用户填出生年份
+  noIntent:boolean  //【新版】true表示没有任何目标
+  promptWeight:boolean //【新版】true表示需要建议用户填体重
+  promptGender:boolean  //【新版】true表示需要建议用户填性别
+  promptYear:boolean  //【新版】true表示需要建议用户填出生年份
 }
 
 intents:[ //训练计划列表。当flowFlags.noIntent=true并且是移动端的时候才会返回
