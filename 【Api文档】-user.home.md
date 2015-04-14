@@ -105,6 +105,7 @@ commentBirthType : '' //参看评论Api文档，此值作为'birthType', courses
 birthType : '' //作用参看课程Api的 course.view 部分
 birthId : '' //false or str , 作用参看课程Api的 course.view 部分
 
+weekDays : ['20140413', '20140414', ...]  //flowFlags.noIntent=false时返回。本周的日期数组。
 courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版】的属性值，要么是新增的，要么是改良过的)
   {
     date:int //【新版】日期
