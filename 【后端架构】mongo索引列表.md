@@ -30,6 +30,8 @@ db.gym_card_pool.ensureIndex({'giveOut':1}, {"background":true})
 db.event_hongbao.ensureIndex({'record':1}, {"background":true})
 db.event_hongbao.ensureIndex({'phone':1}, {"background":true})
 
+db.payment.coupon.ensureIndex({'coupon':1}, {"background":true}) 
+
 ============= 上面是已经done了的，下面不是 =================
 
 
