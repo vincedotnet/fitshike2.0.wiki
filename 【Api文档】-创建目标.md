@@ -23,11 +23,7 @@ lastTargets : { //最新的身体数据（target），可能为空，如果有�
   ...
 }
 
-activeRecord : { //false or object. 如果当前有未关闭的目标，返回该目标记录的数据。否则返回FALSE。
-                 //返回的object数据参见intent.lists里面的每一个对象的格式。
-                 //注意根据不同状态值（这里不会返回40的状态值）的不同交互
-  ...
-}
+activeRecord : false or {Block recordBrief} //如果当前有用户在练的目标，返回该目标记录的数据。否则返回FALSE。
 ```
 
 ## 1.2 intent.setup  保存目标 ##
