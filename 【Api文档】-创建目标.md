@@ -22,7 +22,7 @@ lastTargets : { //最新的身体数据（target），可能为空，如果有�
   'weight':{'value':'67'},
   ...
 }
-
+hasActive:boolean  //=true表明返回activeRecord为对象（即当前有在练计划）
 activeRecord : false or {Block recordBrief} //如果当前有用户在练的目标，返回该目标记录的数据。否则返回FALSE。
 ```
 
