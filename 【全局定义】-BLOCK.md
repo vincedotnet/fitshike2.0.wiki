@@ -128,6 +128,17 @@
     }
 }
 ```  
+{  // BLOCK courseWithPlayDetail
+    playId:str,
+    courseBrief:{Block courseBrief},
+    userBrief:{Block userBrief},
+    calorie:int, //卡路里
+    targets:[],//挑战数据
+    startTime:str,//课程开始时间
+}
+```
+
+```
 
 ```
 {  // BLOCK schItemBrief
