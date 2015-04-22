@@ -31,9 +31,9 @@ totalPage:str,//总页数
 
 如果type!='user' 还需要读取`content`中的`attach`的数据。
 
-attach的数据。
+关于attach的数据。
 
-如果type=='intent' 或者 type=='intentrecord' 那么attach的数据为 attach:{BlockIntent recordBrief}
+如果type=='intentend' 或者 type=='intentrecord' 那么attach的数据为 attach:{BlockIntent recordBrief}
 
 如果type=='intentendcourse' 那么attach的数据为attach:{BlockCourse withPlayDetail}
 
@@ -202,7 +202,7 @@ entryId:'', //发布的时间线的id
 ### 传参： ###
 ```
 {
-    id: str, //时间戳id
+    id: str, //时间线id
 }
 ```
 
