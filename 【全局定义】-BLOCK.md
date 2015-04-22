@@ -127,7 +127,9 @@
         type:'', //教练类型： normal | cloud
     }
 }
-```  
+
+```
+```
 {  // BLOCK courseWithPlayDetail
     playId:str,
     courseBrief:{Block courseBrief},
@@ -136,7 +138,6 @@
     targets:[],//挑战数据
     startTime:str,//课程开始时间
 }
-```
 
 ```
 
