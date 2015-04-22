@@ -33,9 +33,9 @@ totalPage:str,//总页数
 
 关于attach的数据。
 
-如果type=='intentend' 或者 type=='intentrecord' 那么attach的数据为 attach:{BlockIntent recordBrief}
+如果type=='intentend' 或者 type=='intentrecord' 那么attach的数据为 attach:{Block intentBrief}
 
-如果type=='intentendcourse' 那么attach的数据为attach:{BlockCourse withPlayDetail}
+如果type=='intentendcourse' 那么attach的数据为attach:{Block courseWithPlayDetail}
 
 ## 1.2 timeline.outbox 用户个人时间线列表##
 
