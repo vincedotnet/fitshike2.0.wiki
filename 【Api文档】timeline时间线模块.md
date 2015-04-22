@@ -60,7 +60,7 @@ list:
     ...
 ]
 isMe:boolean,//是否是本人发的时间线。
-userStatusBrief:{Block_User statusBrief},
+userStatusBrief:{Block userStatusBrief},
 totalPage:str,//总页数
 ```
 
@@ -209,7 +209,7 @@ entryId:'', //发布的时间线的id
 ### 返回值： ###
 ```
 likedUser:[
-        {BlockUser userTiny}
+        {Block userTiny}
         ...
     ]
 
@@ -233,7 +233,7 @@ likedUser:[
 ### 返回值： ###
 ```
 list:[
-        {BlockUser userTiny}
+        {Block userTiny}
         ...
     ]
 
