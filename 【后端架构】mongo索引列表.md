@@ -12,6 +12,9 @@ db.feed_entry.ensureIndex({'timestamp':1}, {"background":true})
 db.gym_order.ensureIndex({'gymId':1}, {"background":true})
 db.gym_order.ensureIndex({'token':1}, {"unique":true, "background":true})
 db.gym_order.ensureIndex({'consumedTime':-1}, {"background":true})
+db.gym_order.ensureIndex({'reportId':1}, {"background":true})
+
+db.gym_order_report.ensureIndex({'gymId':1}, {"background":true})
 
 db.gym_info.ensureIndex({'weight':-1}, {"background":true})
 db.gym_info.ensureIndex({'ct':-1}, {"background":true})
