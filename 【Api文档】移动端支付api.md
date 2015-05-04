@@ -1,0 +1,36 @@
+# 1, 移动端支付 #
+
+### 请求url： ###
+
+`/payment/order/alipaynative`
+
+### 传参： ###
+```
+{
+    id: str ,//可以传递的参数 月卡为i_card_month 年卡为i_card_long
+    coupon:str //优惠券，可选。
+}
+```
+
+### 返回值： ###
+```
+requestData: {
+    service:str ,//接口名称 固定为 `service`
+    partner:str ,// 合作者身份id
+    _input_charset:str, //默认为 `utf-8`
+    notify_url:str, //服务器异步通知页面路径
+    out_trade_no:str,//商户网站唯一订单号
+    subject:str, //商品名称
+    payment_type:str, //支付类型，默认为`1`
+    seller_id:str, //卖家支付宝账号
+    total_fee:float,//总金额，精确到元.例如0.01
+    sign:str,//签名
+    sign_type:str,//签名方式，默认`rsa`
+    body:str //商品详情
+}
+
+```
+
+### 返回处理： ###
+
+拿到返回之后构建原生请求支付宝接口。
