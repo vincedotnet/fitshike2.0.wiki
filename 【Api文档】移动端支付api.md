@@ -7,7 +7,7 @@
 ### 传参： ###
 ```
 {
-    id: str ,//可以传递的参数 月卡为i_card_month 年卡为i_card_long
+    id: str ,//可以传递的参数 月卡为`i_card_month` 年卡为`i_card_long`
     coupon:str //优惠券，可选。
 }
 ```
