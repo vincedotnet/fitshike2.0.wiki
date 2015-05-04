@@ -15,7 +15,7 @@
 ### 返回值： ###
 ```
 requestData: {
-    service:str ,//接口名称 固定为 `service`
+    service:str ,//接口名称 固定为 `mobile.securitypay.pay`
     partner:str ,// 合作者身份id
     _input_charset:str, //默认为 `utf-8`
     notify_url:str, //服务器异步通知页面路径
