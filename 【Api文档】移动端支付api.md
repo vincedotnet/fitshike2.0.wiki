@@ -58,6 +58,8 @@ successMsg:str //订单成功的提示语
 
 ### 返回处理： ###
 
-1.如果orderError==0 并且 orderStatus==consumed 表示支付成功，输出successMsg
-2.如果orderError==0 并且 orderStatus==newly 如果订单正在创建中，2秒后需要再次请求订单确认的接口，如果还是是创建中，那么显示loading。请求10次。10次之后弹出错误信息，提示联系客服。
-3.如果orderError==1 表示支付失败。弹出联系客服的窗口（建议）。
+1. 如果orderError==0 并且 orderStatus==consumed 表示支付成功，输出successMsg
+
+2. 如果orderError==0 并且 orderStatus==newly 如果订单正在创建中，2秒后需要再次请求订单确认的接口，如果还是是创建中，那么显示loading。请求10次。10次之后弹出错误信息，提示联系客服。
+
+3. 如果orderError==1 表示支付失败。弹出联系客服的窗口（建议）。
