@@ -1,5 +1,30 @@
 # 1, 移动端支付 #
-## 1.1 支付订单##
+## 1.1 支付数据##
+### 请求url： ###
+
+`/payment/order/checkout`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+info: {
+    itemId:str ,//支付接口需要用到的产品的id,这里默认为`i_card_month`
+    introText:str ,// 一卡通介绍文字
+    originalPrice:str, //原价
+    currentPrice:str ,//现价
+}
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.2 支付订单##
 ### 请求url： ###
 
 `/payment/order/alipaynative`
@@ -36,7 +61,7 @@ requestData: {
 拿到返回之后构建原生请求支付宝接口。
 支付成功之后，请求订单确认的接口
 
-## 1.2 确认订单##
+## 1.3 确认订单##
 ### 请求url： ###
 
 `/payment/order/status`
