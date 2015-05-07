@@ -78,6 +78,7 @@ requestData: {
 orderError:int //值为0或者1
 orderStatus:str //值为consumed或者newly
 successMsg:str //订单成功的提示语
+userBrief:{BLOCK userBrief}
 
 ```
 
