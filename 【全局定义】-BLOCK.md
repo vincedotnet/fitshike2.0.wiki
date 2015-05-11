@@ -115,6 +115,7 @@
     bigGoalName:'',     //课程分类名称
     coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
     coverBigUrl:'',  //封面大图的相对路径， /source/image/course/coverBig/jp5469933de7377.jpeg
+    coverShareUrl:'',//微信分享用小图的相对地址
     place:'',  //场地标识 
     placeName:'',  //场地名称 
     duration:'', 视频时长，秒为单位
