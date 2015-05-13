@@ -8,7 +8,7 @@
 
 50005  mc_angelhele_user_targets
 
-50006  mc_angelhele_intent_record
+50006  mc_angelhele_intent_record   (有几个其它的表因为写错，都链接到这个mc了。。)
 
 50007  mc_angelhele_comment_entry
 
