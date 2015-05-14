@@ -11,7 +11,34 @@ phone //如果不是纯数字就不要传过来了
 
 ### 返回值： ###
 ```
-status: false or {BLOCK=packageBrief} //有可升级包的时候返回packageBrief，否则返回false
+status:str   //
+      success=发送成功; 
+      send_failed=发送失败（号码错误或者短信发送不成功等）; 
+      waiting=等待中（每60秒才能再次发送校验码或者修改手机号）
+      too_often=发送太频繁（今天不能再发了）
+      existed=该号码已被使用（别人或者本人已经在使用），请更换一个新号码
 
-waitLeft: false or {BLOCK=packageBrief} //有可升级包的时候返回packageBrief，否则返回false
+waitLeft:int  //只有status=success或者waiting的时候才使用到这个值，用来显示下一次再发验证码还需要等待的秒数
+```
+
+## 1.2 保存手机号 ##
+
+### 请求url： ###
+
+`/phone/store`
+
+### 传参： ###
+```
+phone //如果不是纯数字就不要传过来了
+captchaCode //如果不是6位纯数字就不要传过来了
+```
+
+### 返回值： ###
+```
+error:str   //
+      0=保存成功; 
+      100271=该手机号码已经被人使用
+      100272=该手机号码格式错误
+      100273=校验码错误 
+      100274=保存失败
 ```
