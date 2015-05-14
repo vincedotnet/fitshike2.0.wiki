@@ -21,3 +21,42 @@ canCreate:boolean, //是否可以添加体侧数据。如果可以就显示添�
 
 无
 
+## 1.1 添加测量数据##
+### 请求url： ###
+
+`/physical/add`
+
+### 传参： ###
+```
+targets:身体数据数组 表单的name分别是targets[height], targets[weight] 这样的格式
+photo:照片
+```
+
+### 参数说明： ###
+```
+目前需要上传的数据，以及大小范围
+targets[height], //身高(cm) 80-260
+targets[weight]，//体重(kg) 20-350
+targets[upperarmcircum], //上臂围(cm) 3-100
+targets[bustline], //胸围(cm) 20-260
+targets[waistline],//腰围(cm) 10-200
+targets[hipline],//臀围(cm) 10-260
+targets[zuozijinglilashen60s],//一分钟坐姿静力拉伸
+targets[pushups60s],//一分钟仰卧起坐 1-220
+targets[crunch60s]，//一分钟俯卧撑 1-420
+
+身体指数的计算公式
+BMI = 体重（kg）/身高^2(m)
+WHR = 腰围（cm）/臀围（cm）
+
+```
+
+### 返回值： ###
+```
+无
+
+```
+
+### 返回处理： ###
+
+无
