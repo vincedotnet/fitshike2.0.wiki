@@ -37,11 +37,14 @@ photo:照片
 目前需要上传的数据，以及大小范围
 targets[height], //身高(cm) 80-260
 targets[weight]，//体重(kg) 20-350
+targets[nickcircum], //颈围(cm)
 targets[upperarmcircum], //上臂围(cm) 3-100
 targets[bustline], //胸围(cm) 20-260
 targets[waistline],//腰围(cm) 10-200
 targets[hipline],//臀围(cm) 10-260
-targets[zuozijinglilashen60s],//一分钟坐姿静力拉伸
+targets[thighcircum],//大腿围(cm) 5-160
+targets[shankcircum],//小腿围(cm) 1-100
+targets[zuozijinglilashen],//坐姿静力拉伸(cm)
 targets[pushups60s],//一分钟仰卧起坐 1-220
 targets[crunch60s]，//一分钟俯卧撑 1-420
 
