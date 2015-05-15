@@ -37,7 +37,8 @@ photo:照片
 目前需要上传的数据，以及大小范围
 targets[height], //身高(cm) 80-260
 targets[weight]，//体重(kg) 20-350
-targets[nickcircum], //颈围(cm)
+targets[nickcircum], //颈围(cm)10-80
+targets[forerarmcircum], //前臂围(cm) 10-80
 targets[upperarmcircum], //上臂围(cm) 3-100
 targets[bustline], //胸围(cm) 20-260
 targets[waistline],//腰围(cm) 10-200
