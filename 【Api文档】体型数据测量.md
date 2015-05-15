@@ -44,7 +44,7 @@ targets[waistline],//腰围(cm) 10-200
 targets[hipline],//臀围(cm) 10-260
 targets[thighcircum],//大腿围(cm) 5-160
 targets[shankcircum],//小腿围(cm) 1-100
-targets[zuozijinglilashen],//坐姿静力拉伸(cm)
+targets[zuozijinglilashen],//坐姿静力拉伸(cm) -50~50
 targets[pushups60s],//一分钟仰卧起坐 1-220
 targets[crunch60s]，//一分钟俯卧撑 1-420
 
