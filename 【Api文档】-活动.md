@@ -12,5 +12,5 @@
 ### 返回值： ###
 ```
 expired:boolean  //活动是否过期
-itemId:str //调用购买接口的id
+itemId:str //调用购买接口的id，拿这个id和往常一模一样调用支付宝购物接口和处理即可
 ```
