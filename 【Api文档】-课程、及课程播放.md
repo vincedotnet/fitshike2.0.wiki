@@ -36,6 +36,11 @@ stageId:（可选）。如果是训练计划点进来的就要传birthType和sta
 
 ### 返回值： ###
 ```
+flowFlags : { 
+  promptWeight:boolean //true表示需要建议用户填体重
+  promptGender:boolean  //true表示需要建议用户填性别
+  promptYear:boolean  //true表示需要建议用户填出生年份
+}
 course : { //课程信息，其它默认的数据返回可参见user.home Api。
   ...
   status:'',   // locked=不可播放的课程； active=可播放的课程
