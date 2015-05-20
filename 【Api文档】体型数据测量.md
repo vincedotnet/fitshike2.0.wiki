@@ -57,7 +57,7 @@ WHR = 腰围（cm）/臀围（cm）
 
 ### 返回值： ###
 ```
-无
+userBrief:{Block UserBrief}
 
 ```
 
@@ -86,6 +86,7 @@ record:{
     },
     photoUrl:str,//相片的相对地址
 }
+userBrief:{Block UserBrief}
 
 ```
 
@@ -112,7 +113,7 @@ photo:照片
 
 ### 返回值： ###
 ```
-无
+userBrief:{Block UserBrief}
 
 ```
 
