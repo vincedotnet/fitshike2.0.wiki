@@ -57,6 +57,7 @@ WHR = 腰围（cm）/臀围（cm）
 
 ### 返回值： ###
 ```
+recordId:str
 userBrief:{Block UserBrief}
 
 ```
