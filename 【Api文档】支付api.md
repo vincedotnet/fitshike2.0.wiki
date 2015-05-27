@@ -1,4 +1,3 @@
-# 1, 移动端支付 #
 ## 1.1 支付数据##
 ### 请求url： ###
 
@@ -27,6 +26,23 @@ needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定�
 ### 返回处理： ###
 
 无
+
+## 1.1.1 获取最终价格信息##
+### 请求url： ###
+
+`/payment/price/final/get`
+
+### 传参： ###
+```
+itemId: //商品ID
+coupon: //（可选）如果使用了优惠码就传优惠码
+useWallet: //（可选）如果使用了钱包就传数字1
+```
+
+### 返回值： ###
+```
+finalPriceBrief: {Block finalPriceBrief}
+```
 
 ## 1.2 支付订单##
 ### 请求url： ###
