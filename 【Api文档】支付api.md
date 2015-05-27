@@ -45,9 +45,8 @@ finalPriceBrief: {Block finalPriceBrief}
 ```
 
 ### 返回处理： ###
-```
 拿finalPriceBrief做最终价格和优惠信息的显示。用户点击支付后，如果使用了钱包余额就必须把finalPriceBrief的walletCoin值传到支付接口
-```
+
 
 ## 1.2 支付订单##
 ### 请求url： ###
