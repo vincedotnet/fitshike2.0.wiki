@@ -218,13 +218,11 @@
 ```
 
 ```
-{  // BLOCK adBrief
-    id:str  //banner的id
-    title:str  //活动名称
-    type:str  //值为 app表示app内跳转，值为webview就是打开网页。
-    link:str //外链网页。带有http的绝对地址。
-    picture:str //图片相对地址。
-    route：str //app内跳转的约定
-    params：[] //跳转需要的参数（通常对应api），是一个数组。
+{  // BLOCK finalPriceBrief
+    useCoupon:boolean  //是否使用了优惠码
+    couponReduce:str  //优惠码减少了多少价格  
+    useWallet:boolean  //是否使用了钱包余额
+    walletReduce:str  //钱包余额减少了多少价格
+    finalPrice:str  //最终价格
 }
 ```
