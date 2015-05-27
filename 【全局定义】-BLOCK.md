@@ -179,6 +179,14 @@
 ```
 
 ```
+{  // BLOCK wealthBrief
+    id:str  //用户钱包id
+    coinOrig:int  //钱包余额原始数据（分）  
+    coin:str  //钱包余额(元)
+}
+```
+
+```
 {  // BLOCK timelineBrief
   id:str, //时间线id
   ct:int ,//时间线发布时间戳
