@@ -17,6 +17,7 @@ info: {
     originalPrice:str, //原价
     currentPrice:str ,//现价
 }
+needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定手机窗口
 
 ```
 
