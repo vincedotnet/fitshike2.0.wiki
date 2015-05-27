@@ -56,14 +56,17 @@ finalPriceBrief: {Block finalPriceBrief}
 ### 传参： ###
 ```
 {
-    id: str ,//可以传递的参数 月卡为`i_card_month` 年卡为`i_card_long`
-    coupon:str //优惠券，可选。
+    id: ,//可以传递的参数 月卡为`i_card_month` 年卡为`i_card_long`
+    coupon: //（可选）优惠券。
+    walletCoin: //（可选）余额，从finalPriceBrief的walletCoin值获取
 }
 ```
 
 ### 返回值： ###
 ```
-requestData: {
+go:int //当go=1，正常下订单。 当go=2，直接跳到支付成功页面并正常请求/payment/order/status
+
+requestData: { //(可选)只有go=1的时候才返回。
     service:str ,//接口名称 固定为 `mobile.securitypay.pay`
     partner:str ,// 合作者身份id
     _input_charset:str, //默认为 `utf-8`
