@@ -12,11 +12,14 @@
 ### 返回值： ###
 ```
 info: {
-    itemId:str ,//支付接口需要用到的产品的id,这里默认为`i_card_month`
+    itemId:str ,//支付接口需要用到的产品的id,比如`i_card_month`
     introText:str ,// 一卡通介绍文字
     originalPrice:str, //原价
     currentPrice:str ,//现价
 }
+wealthBrief: {Block wealthBrief}
+canUseCoupon:boolean //=true才显示使用优惠码的选框
+canUseWallet:boolean //=true才显示使用优惠码的选框
 needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定手机窗口
 
 ```
