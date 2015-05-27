@@ -17,5 +17,5 @@
 ```
 expired:boolean  //活动是否过期
 itemId:str //调用购买接口的id，拿这个id和往常一模一样调用支付宝购物接口和返回处理即可
-needPhone:boolean //=true就要弹出绑定手机窗口
+needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定手机窗口
 ```
