@@ -220,9 +220,10 @@
 ```
 {  // BLOCK finalPriceBrief
     useCoupon:boolean  //是否使用了优惠码
-    couponReduce:str  //优惠码减少了多少价格  
+    couponReduce:str  //优惠码优惠了多少价格  
     useWallet:boolean  //是否使用了钱包余额
-    walletReduce:str  //钱包余额减少了多少价格
+    walletCoin:str  //使用了多少钱包余额
+    walletReduce:str  //钱包余额优惠了多少价格
     finalPrice:str  //最终价格
 }
 ```
