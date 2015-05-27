@@ -216,3 +216,15 @@
   ext:{}
 }
 ```
+
+```
+{  // BLOCK adBrief
+    id:str  //banner的id
+    title:str  //活动名称
+    type:str  //值为 app表示app内跳转，值为webview就是打开网页。
+    link:str //外链网页。带有http的绝对地址。
+    picture:str //图片相对地址。
+    route：str //app内跳转的约定
+    params：[] //跳转需要的参数（通常对应api），是一个数组。
+}
+```
