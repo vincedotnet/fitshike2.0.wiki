@@ -18,7 +18,7 @@ info: {
 }
 wealthBrief: {Block wealthBrief}
 canUseCoupon:boolean //=true才显示使用优惠码的选框
-canUseWallet:boolean //=true才显示使用优惠码的选框
+canUseWallet:boolean //=true才显示使用余额支付的选框
 needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定手机窗口
 
 ```
@@ -65,7 +65,7 @@ finalPriceBrief: {Block finalPriceBrief}
 ### 返回值： ###
 ```
 go:int //当go=1，正常下订单。 当go=2，直接跳到支付成功页面并正常请求/payment/order/status
-
+orderId:str //（可选）当go=2的时候才返回，请求/payment/order/status接口用
 requestData: { //(可选)只有go=1的时候才返回。
     service:str ,//接口名称 固定为 `mobile.securitypay.pay`
     partner:str ,// 合作者身份id
