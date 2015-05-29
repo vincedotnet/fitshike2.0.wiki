@@ -11,6 +11,8 @@
 
 ### 返回值： ###
 ```
+userBrief: {Block userBrief}
+wealthBrief: {Block wealthBrief}
 phone: '' //（可选），不为空则预输入到表单上
 ```
 
