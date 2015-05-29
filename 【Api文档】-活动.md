@@ -26,10 +26,6 @@ needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定�
 
 `/event/referral/view`
 
-### 特殊说明： ###
-
-这里还需要把显示用户一卡通状态的地方根据userBrief的account值来修改相应显示文字
-
 ### 传参： ###
 ```
 无
