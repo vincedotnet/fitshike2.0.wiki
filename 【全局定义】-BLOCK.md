@@ -227,3 +227,14 @@
     finalPrice:str  //最终价格
 }
 ```
+
+```
+{  // BLOCK walletRecord
+    id:str  //record id
+    tradeTime:str  //时间戳
+    value:str  //余额正负值
+    totalLeft:str  //剩余余额
+    displayType:str  //显示类型（例：赠送）
+    displayDetail:str  //显示详情（例：新用户注册）
+}
+```
