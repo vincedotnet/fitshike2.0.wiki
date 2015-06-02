@@ -183,6 +183,8 @@
     id:str  //用户钱包id
     coinOrig:int  //钱包余额原始数据（分）  
     coin:str  //钱包余额(元)
+    pendingCoinOrig:int  //被冻结余额原始数据（分）  
+    pendingCoin:str  //被冻结余额(元)
 }
 ```
 
