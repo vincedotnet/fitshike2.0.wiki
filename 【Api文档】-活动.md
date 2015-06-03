@@ -36,6 +36,11 @@ needPhone:boolean //如果=true，“点击支付的时候“就要弹出绑定�
 expired:boolean  //活动是否过期
 referralCode:str //用户的推荐码
 awardCoin:str //活动奖励钱数目。如果是0或者expired=true，应该展示无奖励状态界面
+
+eventRegister: { //注册活动的数据
+  expired:boolean //是否过期
+  awardCoin:str //奖励钱数目
+}
 ```
 
 ## 2.1 banner幻灯片 ##
