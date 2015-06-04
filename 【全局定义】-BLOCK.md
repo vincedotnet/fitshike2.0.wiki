@@ -222,6 +222,7 @@
 ```
 {  // BLOCK finalPriceBrief
     useCoupon:boolean  //是否使用了优惠码
+    couponWrong:boolean  //=true表示上传了优惠码但是是错的
     couponReduce:str  //优惠码优惠了多少价格  
     useWallet:boolean  //是否使用了钱包余额
     walletCoin:str  //使用了多少钱包余额
