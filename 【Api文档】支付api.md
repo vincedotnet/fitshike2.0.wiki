@@ -66,7 +66,7 @@ finalPriceBrief: {Block finalPriceBrief}
 ```
 go:int //当go=1，正常下订单。 当go=2，直接跳到支付成功页面并正常请求/payment/order/status
 orderId:str //（可选）当go=2的时候才返回，请求/payment/order/status接口用
-requestData: { //(可选)只有go=1的时候才返回。
+requestData: { //(可选)只有go=1的时候才返回。！！！注意2.7以上的app版本返回一个字符串。
     service:str ,//接口名称 固定为 `mobile.securitypay.pay`
     partner:str ,// 合作者身份id
     _input_charset:str, //默认为 `utf-8`
