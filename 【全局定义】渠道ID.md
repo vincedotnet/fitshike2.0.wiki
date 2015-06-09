@@ -43,3 +43,9 @@ android 百度 = android_fit_140
 
 android 华为 = android_fit_160
 
+============= ANDROIDTV =================
+
+android tv 自渠道 = androidtv_fit_010
+
+android tv 乐视 = androidtv_fit_250
+
