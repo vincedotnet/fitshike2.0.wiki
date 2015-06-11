@@ -87,7 +87,8 @@ result=0(成功)的情况下,使用输入的email和密码ajax请求“上传登
 ```
 POST {
   email:'',  //如果是匿名账号登陆，不传
-  pwd:'',  
+  pwd:'',  //如果是使用authToken登录就不需要传pwd
+  authToken: 
   anonId:''  //如果是匿名账号登陆，就传
   isWap: //=1表明是wap
   goto: //='false'表明禁止服务器控制登录后跳转
@@ -96,7 +97,7 @@ POST {
 
 ### 返回值： ###
 ```
-result :(可选)。 有此值且等于0为成功
+result :(可选)。 有此值且等于0为成功。=10是authToken出错、客户端必须销毁它
 userBrief : {
   id : '', //用户ID
   name : '', //用户name
@@ -182,3 +183,39 @@ year:int  //年龄， 非0数字就预输入到注册表单上
 
 ### 返回处理： ###
 按普通用户的注册流程走
+
+# 4.扫码登录 #
+
+## 4.1 auth.uuid.set 扫码设置uuid ##
+
+### 请求url： ###
+
+`/auth/uuid/set`
+
+### 传参： ###
+```
+uuid : 一个客户端生成的uuid+一定长度的随机字符串
+```
+
+### 返回值： ###
+```
+ 无
+```
+
+## 4.2 auth.token.get 使用uuid获取用户token ##
+
+### 请求url： ###
+
+`/auth/token/get`
+
+### 传参： ###
+```
+uuid : 之前生成的uuid
+```
+
+### 返回值： ###
+```
+result:int //0为成功。1为继续轮询（必须每3秒才请求一次并且有个超时关闭二维码）
+authToken:str //成功才返回。用来登录的token，记录在本地每次打开app拿来登录
+email:str //成功才返回。用来登录的email，记录在本地
+```
