@@ -80,6 +80,8 @@ successMsg:'' //带指令消息
 
 result=0的处理： 把successMsg直接渲染出来。
 
+result=1:要求输入手机号码
+
 result=2:empty
 
 result=3:expired
