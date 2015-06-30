@@ -105,5 +105,25 @@ feed : {
 无
 ```
 
+## 1.5 feed.sendUser给用户发私信 ##
+
+
+### 请求url： ###
+
+`/feed/sendUser`
+
+### 传参： ###
+```
+{
+  userId:str,  //用户id
+  title:str，//私信标题
+  content:str,//私信内容
+}
+```
+
+### 返回值： ###
+```
+feedId:str //私信id
+```
 
 
