@@ -46,7 +46,7 @@ playSources : { //和course.play的返回相同，详细数据参看course.play�
 ```
 calendar:{
     '20150630':[
-            0 =>{//参照live/index中的playingEntry},
+            {Block liveDetail},
             ...
         ],
     '20150701':[],
