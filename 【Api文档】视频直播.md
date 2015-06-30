@@ -38,7 +38,9 @@ playSource : {},
 ### 返回处理： ###
 
 如果`status=playing` 那么说明有课程正在直播，课程的播放数据从`playingEntry`中取，播放时间点为`playingTime`
+
 如果`status=waiting` 那么说明无正在直播课程，下节可播放数据从`nextEntry`中取，等待时间为`waitingTime`
+
 如果`status=ending` 那么说明无正在直播课程，也没有下节可以播放课程。
 
 ## 1.1.1 直播日历##
