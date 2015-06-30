@@ -131,6 +131,11 @@ courseType: '' //视频的类型：normal test relax  , 其中test和relax类型
 ```
 calorieBurn :int 燃烧的卡路里数
 如果播放中途出了 code!=0\网络连接\ 等任何问题的话，应该显示个图标警告用户可以重连什么的
+audiencesTotal:int //观众总数
+audiences:[  //观众列表
+  {Block userTiny},
+  ...
+]
 ```
 
 ## 2.3 course.play.target 播放中上传指标数据 ##
