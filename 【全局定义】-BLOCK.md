@@ -259,6 +259,7 @@
     id : str ,//直播id
     startTime : int ,//直播开始时间戳
     courseId : str , //直播视频id
+    dj : str,//视频主播
     type : str,// live 是直播，recorded 是录播
     ended : boolean ,//直播是否已经结束。
     endTime : int ,//直播结束时间
