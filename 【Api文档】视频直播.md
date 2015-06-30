@@ -12,30 +12,14 @@
 ```
 notice : str ,//直播公告
 status : str ,//直播状态,可能为 playing,waiting,ending
-playingEntry : {
-        id : str ,//直播id
-        startTime : int ,//直播开始时间戳
-        courseId : str , //直播视频id
-        type : str,// live 是直播，recorded 是录播
-        ended : boolean ,//直播是否已经结束。
-        endTime : int ,//直播结束时间
-        courseDetail : {Block CourseDetail},
-    } ,
+playingEntry : {Block liveDetail} ,
 playingTime : int ,//视频播放时间
-nextEntry : {
-        id : str ,//直播id
-        startTime : int ,//直播开始时间戳
-        courseId : str , //直播视频id
-        type : str,// live 是直播，recorded 是录播
-        ended : boolean ,//直播是否已经结束。
-        endTime : int ,//直播结束时间
-        courseDetail : {Block CourseDetail},
-    },
+nextEntry : {{Block liveDetail},
 waitingTime : int ,//下次视频的等待时间
-playSource : {
-        envent:[],
+playSources : { //和course.play的返回相同，详细数据参看course.play接口
+        envent:{},
         videoUrl : str，
-        playId : str，
+        playId : str， //这里注意没登陆的时候返回的是空。没登陆的情况下不要请求course.playing
         courseType : normal,
     },
 ```
@@ -78,4 +62,31 @@ calendar:{
 
 ```
 无
+```
+
+## 1.1.2 直播观众 ##
+### 请求url： ###
+
+`/live/audiences`
+
+### 传参： ###
+```
+liveEntryId:
+num:要获取的数目
+```
+
+### 返回值： ###
+```
+audiencesTotal:int //观众总数
+audiences:[  //观众列表
+  {Block userTiny},
+  ...
+]
+```
+
+### 返回处理： ###
+
+```
+在登录状态并全屏的时候，应该直接获取course.playing的返回来刷新观众列表。不要用本接口。
+只有获取“更多”的时候，才请求本接口
 ```
