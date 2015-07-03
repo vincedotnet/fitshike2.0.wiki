@@ -242,3 +242,51 @@ list:[
 ### 返回处理： ###
 
 无
+
+## 1.8 timeline.following我关注的用户列表#
+
+### 请求url： ###
+
+`/timeline/following`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+list:[
+        {Block userTiny}
+        ...
+    ]
+
+```
+
+### 返回处理： ###
+
+无
+
+## 1.9 timeline.follower关注我的用户列表#
+
+### 请求url： ###
+
+`/timeline/follower`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+list:[
+        {Block userTiny}
+        ...
+    ]
+
+```
+
+### 返回处理： ###
+
+无
