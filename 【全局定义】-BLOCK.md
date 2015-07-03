@@ -174,6 +174,7 @@
     pic:str  //等级图片相对地址
     percent:int  //升级进度百分比
   }
+  isFollowed:boolean,//是不是已经关注
   ext:{}
 }
 ```
