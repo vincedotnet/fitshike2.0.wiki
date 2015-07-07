@@ -139,3 +139,26 @@ newPwd:  //新密码。前端需要检查正则格式
 ```
 result:int  =0表明修改成功
 ```
+
+## 1.8 user.profile 用户个人资料##
+
+### 请求url： ###
+
+`/user/profile`
+
+### 传参： ###
+```
+{
+    userId:str //用户id ,可选。
+}
+```
+
+### 返回值： ###
+```
+isMe:boolean,//是否是本人
+userStatusBrief:{Block userStatusBrief},
+```
+
+### 返回处理： ###
+
+无
