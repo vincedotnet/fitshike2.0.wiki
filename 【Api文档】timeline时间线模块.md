@@ -291,25 +291,3 @@ list:[
 
 无
 
-## 2.0 timeline.profile 用户个人资料##
-
-### 请求url： ###
-
-`/timeline/profile`
-
-### 传参： ###
-```
-{
-    userId:str //用户id ,可选。
-}
-```
-
-### 返回值： ###
-```
-isMe:boolean,//是否是本人
-userStatusBrief:{Block userStatusBrief},
-```
-
-### 返回处理： ###
-
-无
