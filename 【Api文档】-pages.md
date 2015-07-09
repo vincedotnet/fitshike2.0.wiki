@@ -24,4 +24,8 @@ versionUpdate : false or {BLOCK=packageBrief} //有可升级包的时候返回pa
 contacts : {
   serviceTel : ['0755-86503630', '15818675272', ...] // 客服电话数组
 }
+
+chats : {
+  appKey : str //聊天服务appKey
+}
 ```
