@@ -155,7 +155,6 @@ result:int  =0表明修改成功
 
 ### 返回值： ###
 ```
-isMe:boolean,//是否是本人
 userStatusBrief:{Block userStatusBrief},
 ```
 
