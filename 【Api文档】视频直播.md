@@ -33,6 +33,8 @@ playSources : { //和course.play的返回相同，详细数据参看course.play�
 
 如果`status=ending` 那么说明无正在直播课程，也没有下节可以播放课程。
 
+如果有视频直播，但是`chartroomId`为空，则说明聊天室创建失败。此时要关闭聊天功能。
+
 ## 1.1.1 直播日历##
 ### 请求url： ###
 
