@@ -161,3 +161,26 @@ userStatusBrief:{Block userStatusBrief},
 ### 返回处理： ###
 
 无
+
+
+## 1.9 user.tiny 用户个人简短资料##
+
+### 请求url： ###
+
+`/user/tiny`
+
+### 传参： ###
+```
+{
+    userId:str //用户id ,可选。
+}
+```
+
+### 返回值： ###
+```
+userTiny:{Block userTiny}
+```
+
+### 返回处理： ###
+
+无
