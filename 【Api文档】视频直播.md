@@ -11,6 +11,7 @@
 ### 返回值： ###
 ```
 notice : str ,//直播公告
+audio: str ,//rtmp音频直播地址。
 status : str ,//直播状态,可能为 playing,waiting,ending
 chartroomId : str, //直播间的id ,也是entry的id
 playingEntry : {Block liveDetail} ,
@@ -27,7 +28,7 @@ playSources : { //和course.play的返回相同，详细数据参看course.play�
 
 ### 返回处理： ###
 
-如果`status=playing` 那么说明有课程正在直播，课程的播放数据从`playingEntry`,`playSources`中取，播放时间点为`playingTime`。就是用户点击播放后，课程进度跳到playingTime的位置，并且马上发一次course.playing请求。聊天室的idchartroomId。
+如果`status=playing` 那么说明有课程正在直播，课程的播放数据从`playingEntry`,`playSources`中取，播放时间点为`playingTime`。音频直播的url为`audio` 。就是用户点击播放后，课程进度跳到playingTime的位置，并且马上发一次course.playing请求。聊天室的idchartroomId。
 
 如果`status=waiting` 那么说明无正在直播课程，下节可播放数据从`nextEntry`中取，等待时间为`waitingTime`
 
