@@ -184,3 +184,26 @@ userTiny:{Block userTiny}
 ### 返回处理： ###
 
 无
+
+## 2.0 user.log.action 客户端上报日志##
+
+### 请求url： ###
+
+`/user/log/action`
+
+### 传参： ###
+```
+{
+    actionType:str 
+    data:数组
+}
+```
+
+### 返回值： ###
+```
+无
+```
+
+### 返回处理： ###
+
+无
