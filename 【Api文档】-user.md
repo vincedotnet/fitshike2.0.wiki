@@ -197,6 +197,15 @@ userTiny:{Block userTiny}
     actionType:str 
     data:数组
 }
+这个接口是客户端上报通用接口，根据不同的情况上报不同的参数值即可：
+1，播放明显卡顿上报：
+    actionType=CLIENT_PLAYER_STUCK
+    data={
+      'courseId'=>str //课程id，一定要是courseId不是其它的id
+      'carrier'=>str //网络运营商
+      'cellular'=>str //网络类型，3g、4g或wifi等
+    }
+
 ```
 
 ### 返回值： ###
