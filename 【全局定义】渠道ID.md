@@ -49,3 +49,5 @@ android tv 自渠道 = androidtv_fit_010
 
 android tv 乐视 = androidtv_fit_250
 
+android tv 小米 = androidtv_fit_260
+
