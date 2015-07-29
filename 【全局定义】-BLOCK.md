@@ -100,6 +100,7 @@
     duration:'', 视频时长，秒为单位
     coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
     type:'', //类型.  normal=普通， test=体侧， relax=拉伸。
+    visitorNum:int,//访客数目
 }
 ```  
 
