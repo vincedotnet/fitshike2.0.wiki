@@ -50,6 +50,10 @@ birthType = false or str //起源类型，如果非false，则需要在开始or�
 birthId = false or str //起源ID，如果非false，则需要在开始or继续播放的API中回传server
 x = false or str //播放时间点，如果非false，则需要在开始or继续播放的API中回传server
 continueTime = false or str //续播的锚点秒数。如果非false，则可以续播，并且续播从此秒数开始。 
+visitors :{//播放课程的总数，还有播放过课程的用户列表
+    visitorNum:int,//课程播放次数
+    userList:[Block userTiny,.....],//播放过课程的用户列表
+},
 ```
 
 # 2.课程播放 API #
