@@ -105,6 +105,23 @@ events: { //课程交互信息。里面各类型都是可选为空的。
   }, ...]
 }
 videoUrl: '' //视频相对地址
+videoLowUrl: ''//低清视频播放地址
+videoUrlList:{
+    oss:{
+        'high':'',//高清视频播放地址
+        'low':'',//低清视频播放地址
+    },
+    qiniu:{
+        'high':{
+            'bandwidth':int,//带宽
+            'url':'',//高清视频播放m3u8下载地址
+        },
+        'low':{
+            'bandwidth':int,//带宽
+            'url':'',//低清视频播放m3u8下载地址
+        }
+    }
+}
 playId : '' //本次播放记录ID，在course.playing中回传。如果播放类型是'preview'，则这里返回的是空字符串
 courseType: '' //视频的类型：normal test relax  , 其中test和relax类型视频播放中不出现难易选择
 ```
