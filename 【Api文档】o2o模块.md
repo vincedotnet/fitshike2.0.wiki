@@ -47,6 +47,13 @@ gymTimesMax : int, //（每间健身房）最大能消费的次数
 ### 返回值： ###
 ```
 gymDetail : {BLOCK gymDetail}
+visitors :{//去过健身房总数，以及用户列表
+    visitorNum:int,//健身房去过的次数
+    userList:[//用户列表
+        0=>Block userTiny,
+        ...
+    ],
+},
 canOrder :boolean, //同pages.gym
 accountGymStatus : '', //同pages.gym
 timesConsumed : int, //同pages.gym
