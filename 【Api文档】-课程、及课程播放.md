@@ -52,7 +52,10 @@ x = false or str //播放时间点，如果非false，则需要在开始or继续
 continueTime = false or str //续播的锚点秒数。如果非false，则可以续播，并且续播从此秒数开始。 
 visitors :{//播放课程的总数，还有播放过课程的用户列表
     visitorNum:int,//课程播放次数
-    userList:[Block userTiny,.....],//播放过课程的用户列表
+    userList:[//播放过课程的用户列表
+        0=>Block userTiny,
+        ...
+    ],
 },
 ```
 
