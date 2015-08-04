@@ -62,6 +62,10 @@ courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版�
         userBrief:{ }  //用户数据block
         intro:'', //教练一句话简介
         type:'', //教练类型： normal | cloud
+    },
+    visitors:{
+        visitorNum:int,//观看课程人数
+        userList:[],观看视频用户列表。
     }
   },
   ...
