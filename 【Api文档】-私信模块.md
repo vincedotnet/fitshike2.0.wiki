@@ -28,7 +28,8 @@ feeds : {
     to:'',//用户id或者为空
 	start:'',//私信发送的时间 单位为秒
     title:'',//私信标题
-    status:'',//私信状态（read/unread 为未读或者已读）
+    userBrief : Block userTiny//如果可以回复那么就显示要回复的用户的数据
+    replyAble : true, //是否可以回复。移动端显示回复按钮。
   }
   ...
  ]
@@ -62,6 +63,8 @@ feed : {
 	start:'',//私信发送的时间，单位为秒
     title:'',//私信标题
     content:'',//私信内容
+    userBrief : Block userTiny//如果可以回复那么就显示要回复的用户的数据
+    replyAble : true, //是否可以回复。移动端显示回复按钮。
 }
 ```
 
