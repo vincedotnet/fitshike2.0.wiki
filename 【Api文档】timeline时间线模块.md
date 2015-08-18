@@ -189,7 +189,7 @@ entryId:'', //发布的时间线的id
 
 无
 
-## 1.7 timeline.like 点赞时间线#
+## 1.7 timeline.like 给时间线点赞#
 
 ### 请求url： ###
 
@@ -215,7 +215,35 @@ likedUser:[
 
 无
 
-## 1.7 timeline.recommend 推荐用户列表#
+
+## 1.8 timeline.liked 时间线点赞用户（分页）#
+
+### 请求url： ###
+
+`/timeline/liked`
+
+### 传参： ###
+```
+{
+    id: str, //时间线id
+    page: int ,//页数
+}
+```
+
+### 返回值： ###
+```
+totalNum：int, //总点赞次数
+userLists:[{Block userTiny},...], //点赞的用户列表
+totalPage:int //总的页数。
+```
+
+### 返回处理： ###
+
+总点赞次数可能大于实际的人数。
+
+
+
+## 1.9 timeline.recommend 推荐用户列表#
 
 ### 请求url： ###
 
