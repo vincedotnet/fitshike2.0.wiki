@@ -218,6 +218,12 @@
       }
       ...
   ],
+  commentSnapshot：{
+    infoTotal:int  //评论总数
+    lastUserId:str  //最近一条评论的用户ID
+    lastUserName:str  //最近一条评论的用户名
+    lastContent:str  //最近一条评论的内容
+  }
   ext:{}
 }
 ```
