@@ -166,7 +166,7 @@ entryId:'', //发布的时间线的id
 
 无
 
-## 1.6 timeline.unfollow 取消关注用户#
+## 1.7 timeline.unfollow 取消关注用户#
 
 ### 请求url： ###
 
@@ -189,7 +189,7 @@ entryId:'', //发布的时间线的id
 
 无
 
-## 1.7 timeline.like 给时间线点赞#
+## 1.8 timeline.like 给时间线点赞#
 
 ### 请求url： ###
 
@@ -216,7 +216,7 @@ likedUser:[
 无
 
 
-## 1.8 timeline.liked 时间线点赞用户（分页）#
+## 1.9 timeline.liked 时间线点赞用户（分页）#
 
 ### 请求url： ###
 
@@ -243,7 +243,7 @@ totalPage:int //总的页数。
 
 
 
-## 1.9 timeline.recommend 推荐用户列表#
+## 2.0 timeline.recommend 推荐用户列表#
 
 ### 请求url： ###
 
@@ -267,7 +267,7 @@ list:[
 
 无
 
-## 1.8 timeline.following我关注的用户列表#
+## 2.1 timeline.following我关注的用户列表#
 
 ### 请求url： ###
 
@@ -291,7 +291,7 @@ list:[
 
 无
 
-## 1.9 timeline.follower关注我的用户列表#
+## 2.2 timeline.follower关注我的用户列表#
 
 ### 请求url： ###
 
