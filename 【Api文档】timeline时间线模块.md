@@ -84,8 +84,6 @@ totalPage:str,//总页数
 ### 返回值： ###
 ```
 timelineBrief:{Block timelineBrief}
-birthType:str,// 用于评论时间线
-birthId:str // 用户评论时间线
 ```
 
 ### 返回处理： ###
