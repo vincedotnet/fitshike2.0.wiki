@@ -7,7 +7,7 @@
 
 ### 传参： ###
 ```
-无
+page:int //返回的页数
 ```
 
 ### 返回值： ###
@@ -17,7 +17,8 @@ hot:
     {extends BLOCK timelineBrief
     },
     ...
-]
+]，
+totalPage : int ,//总的页数
 
 ### 返回处理： ###
 
