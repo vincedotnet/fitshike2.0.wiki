@@ -86,8 +86,8 @@ result=0(成功)的情况下,使用输入的email和密码ajax请求“上传登
 ### 传参： ###
 ```
 POST {
-  email:'',  //如果是匿名账号登陆，不传
-  pwd:'',  //如果是使用authToken登录就不需要传pwd
+  email:'',  //如果是匿名账号登陆，不传。其它如第三方登录也不传。
+  pwd:'',  //如果是使用authToken登录就不需要传pwd。其它如第三方登录也不传。
   authToken: 
   anonId:''  //如果是匿名账号登陆，就传
   isWap: //=1表明是wap
