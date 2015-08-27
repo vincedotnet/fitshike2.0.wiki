@@ -92,7 +92,7 @@ POST {
   anonId:''  //如果是匿名账号登陆，就传
   isWap: //=1表明是wap
   goto: //='false'表明禁止服务器控制登录后跳转
-  openAuth: //如果是第三方登录，就上传这个，数据格式为数组。
+  openAuth: //如果是第三方登录，就上传这个(email,pwd,authToken,anonId这些无关的参数就不要传了)，数据格式为数组。
               比如微信登录就上传openAuth[type]='weixin', openAuth[code]=xxx
 }
 ```
