@@ -1,9 +1,13 @@
 db.auth_self.ensureIndex({'emailLower':1}, {"background":true})
 db.auth_self.ensureIndex({'anonId':1}, {"background":true})
 db.auth_self.ensureIndex({'pwdToken':1}, {"background":true})
+
 db.user_info.ensureIndex({'emailLower':1}, {"background":true})
 db.user_info.ensureIndex({'name':1}, {"background":true})
 db.user_info.ensureIndex({'uuid':1}, {"background":true})
+db.user_info.ensureIndex({'nameOrig':1}, {"background":true})
+db.user_info.ensureIndex({'nameStep':1}, {"background":true})
+
 db.target_metrics.ensureIndex({'metric':1}, {"background":true})
 db.target_metrics.ensureIndex({'userId':1, 'metric':1, 'x':1}, {"background":true})
 db.feed_entry.ensureIndex({'type':1}, {"background":true})
@@ -27,6 +31,8 @@ db.payment_order.ensureIndex({'consumedTime':-1}, {"background":true})
 db.payment_order.ensureIndex({'status':1}, {"background":true})   
 
 db.timeline_entry.ensureIndex({'userId':1}, {"background":true})
+db.timeline_entry.ensureIndex({'type':1}, {"background":true})
+db.timeline_entry.ensureIndex({'sortScore':1}, {"background":true})
 
 db.gym_card_pool.ensureIndex({'cardNo':1}, {"background":true})
 db.gym_card_pool.ensureIndex({'batchId':1}, {"background":true})
