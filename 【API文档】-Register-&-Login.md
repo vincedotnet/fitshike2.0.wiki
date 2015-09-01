@@ -90,6 +90,7 @@ POST {
   pwd:'',  //如果是使用authToken登录就不需要传pwd。其它如第三方登录也不传。
   authToken: 
   anonId:''  //如果是匿名账号登陆，就传
+  mtk:''  //本地有这个就用这个登录，email,pwd,authToken,anonId这些无关的参数就不要传了
   isWap: //=1表明是wap
   goto: //='false'表明禁止服务器控制登录后跳转
   openAuth: //如果是第三方登录，就上传这个(email,pwd,authToken,anonId这些无关的参数就不要传了)，数据格式为数组。
@@ -100,6 +101,7 @@ POST {
 ### 返回值： ###
 ```
 result :(可选)。 有此值且等于0为成功。=10是authToken出错、客户端必须销毁它
+mtk : (可选)。如果有这个返回，就保存在本地，以后都用这个登录。
 userBrief : {
   id : '', //用户ID
   name : '', //用户name
