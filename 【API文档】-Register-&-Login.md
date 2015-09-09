@@ -88,7 +88,6 @@ result=0(成功)的情况下,使用输入的email和密码ajax请求“上传登
 POST {
   email:'',  //如果是匿名账号登陆，不传。其它如第三方登录也不传。
   pwd:'',  //如果是使用authToken登录就不需要传pwd。其它如第三方登录也不传。
-  authToken: 
   anonId:''  //如果是匿名账号登陆，就传
   mtk:''  //本地有这个就用这个登录，email,pwd,authToken,anonId这些无关的参数就不要传了
   isWap: //=1表明是wap
@@ -220,6 +219,5 @@ uuid : 之前生成的uuid
 ### 返回值： ###
 ```
 result:int //0为成功。1为继续轮询（必须每3秒才请求一次并且有个超时关闭二维码）
-authToken:str //成功才返回。用来登录的token，记录在本地每次打开app拿来登录
-email:str //成功才返回。用来登录的email，记录在本地
+mtk:str //成功才返回。用来登录的token，记录在本地每次打开app拿来登录
 ```
