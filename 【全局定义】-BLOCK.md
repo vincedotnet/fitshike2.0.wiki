@@ -288,6 +288,7 @@
 ```
 {  // BLOCK sessionBrief
     id : str ,//邮件会话的id
+    inBlacklist : boolean,//是否在黑名单中
     createdTime : int , //邮件会话创建的时间
     toUserTiny : Block userTiny, //收件人的信息
     lastEntry : Block letterBrief, //最近一条邮件内容
