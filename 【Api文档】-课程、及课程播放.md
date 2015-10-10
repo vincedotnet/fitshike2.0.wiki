@@ -147,7 +147,7 @@ courseType: '' //视频的类型：normal test relax  , 其中test和relax类型
 {
   playId:参见course.play说明,
   played:当前播放进度的秒数, 
-  cpt:当前这一次打开后（不管是新播放还是继续播放），从0开始累计播放过的秒数，每发一次playing请求之后也清0。最少传1。
+  cpt:当前这一次打开后（不管是新播放还是继续播放），从0开始累计播放过的秒数，每发一次playing请求之后也清0。
   type:如果本次播放是属于“重播”，必须type=='replay'
 }
 ```
