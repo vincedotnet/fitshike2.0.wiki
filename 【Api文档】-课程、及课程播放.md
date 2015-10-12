@@ -63,7 +63,7 @@ visitors :{//播放课程的总数，还有播放过课程的用户列表
 ## 2.1 course.play 开始or继续播放or重播 ##
 
 ### 特殊说明！ ###
-如果用户在client端播放过程中暂停了播放，但没有退出进入播放的那个页面（user.home或者course.view等），这个时候用户再点击“开始播放”或者“继续播放”都不应该再请求服务器端，直接client端触发播放。但如果用户刷新了(user.home或者course.view等)，就得重新全按server Api走。（注意！这里的逻辑和"重播"是没有关系的）
+如果用户在client端播放过程中暂停了播放，但没有退出进入播放的那个页面（user.home或者course.view等），这个时候用户再点击“继续播放”都不应该再请求服务器端，直接client端触发播放。但如果用户刷新了(user.home或者course.view等)，就得重新全按server Api走。（注意！这里的逻辑和"重播"是没有关系的）
 
 ### 请求url： ###
 
