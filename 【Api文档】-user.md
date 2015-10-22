@@ -185,6 +185,26 @@ userTiny:{Block userTiny}
 
 无
 
+## 1.10 user.me “我”##
+
+### 请求url： ###
+
+`/user/me`
+
+### 传参： ###
+```
+无
+```
+
+### 返回值： ###
+```
+userBrief:{Block userBrief}
+userStatusBrief:{Block userStatusBrief}
+```
+
+### 返回处理： ###
+无
+
 ## 2.0 user.log.action 客户端上报日志##
 
 ### 请求url： ###
