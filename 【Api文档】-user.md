@@ -201,6 +201,8 @@ userTiny:{Block userTiny}
 ```
 userBrief:{Block userBrief}
 userStatusBrief:{Block userStatusBrief}
+canUpdate:boolean  //是否需要提示升级
+versionUpdate:空数组 or {Block packageBrief}   //只有canUpdate为true的时候返回block
 ```
 
 ### 返回处理： ###
