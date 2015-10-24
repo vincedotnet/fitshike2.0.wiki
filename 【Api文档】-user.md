@@ -14,6 +14,7 @@
 userBrief: {Block userBrief}
 wealthBrief: {Block wealthBrief}
 phone: '' //（可选），不为空则预输入到表单上
+canChangePwd :boolean  //是否可以修改密码 
 ```
 
 ## 1.1 user.set 用户设置上传 ##
