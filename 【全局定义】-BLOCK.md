@@ -295,3 +295,28 @@
     unread ：int ,// 会话未读的数量。
 }
 ```
+
+
+```
+{  // BLOCK filmTiny
+    id : str ,//小视频的id
+    title: str,//小视频标题
+    status: str, //状态
+    cover: str, //封面的相对地址
+    coverWithBtn: //封面的相对地址（有水印用于微信分享）
+}
+```
+
+
+```
+{  // BLOCK filmBrief
+    id : str ,//小视频的id
+    title: str,//小视频标题
+    status: str, //状态
+    cover: str, //封面的相对地址
+    coverWithBtn:str, //封面的相对地址（有水印用于微信分享）
+    source: str, //原始图地址
+    expertBrief: Block expertBrief, //教练信息
+    likedUsers :[userTiny,...], //点赞用户列表
+}
+```
