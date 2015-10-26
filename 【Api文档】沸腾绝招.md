@@ -53,7 +53,7 @@ filmTiny
 
 分享的网址的拼接方式为
 
-{域名}/film?id={id}
+{域名}/film/view?id={id}
 
 
 
