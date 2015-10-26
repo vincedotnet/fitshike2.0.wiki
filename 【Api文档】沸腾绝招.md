@@ -55,5 +55,27 @@ filmTiny
 
 {域名}/film/view?id={id}
 
+### 1.3 film.view 接口 ###
+
+### 请求url： ###
+
+`/film/view`
+
+### 传参： ###
+```
+id : str //视频的id
+```
+
+### 返回值： ###
+```
+filmBrief
+```
+
+### 返回处理： ###
+
+无
+
+
+
 
 
