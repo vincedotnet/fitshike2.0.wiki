@@ -101,7 +101,8 @@
     duration:'', 视频时长，秒为单位
     coverSmallUrl:'',  //封面小图的相对路径， /source/image/course/coverSmall/jp5469933de7377.jpeg
     type:'', //类型.  normal=普通， test=体侧， relax=拉伸。
-    visitorNum:int,//播放次数
+    visitorNum:int,//播放次数,
+    version:int,//课程版本
 }
 ```  
 
@@ -121,6 +122,7 @@
     place:'',  //场地标识 
     placeName:'',  //场地名称 
     duration:'', 视频时长，秒为单位
+    version:int,//课程版本
     status:'',   // played=已经练过的课； active=激活的课程； booked=预订的课程
     type:'', //类型.  normal=普通， test=体侧， relax=拉伸。
     coach:{ //全部可选
