@@ -148,6 +148,7 @@
 
 ```
 {  // BLOCK schItemBrief
+  isRest: //当天是否休息，如果休息就没有courseTiny返回。
   courseTiny:{} //block courseTiny
   stageId:str  //训练计划的关卡ID
   played:int  //=0未完成；=1完成过
