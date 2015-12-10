@@ -40,9 +40,9 @@ courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版�
     date:int //【新版】日期
     stageId:str //【新版】训练计划关卡ID    
     played:int //【新版】=1为完成过；=0未完成过   
-    isRest:bool //当天是否休息，如果休息就没有下面任何关于课程的数据。
 
     id:'',
+    isRest:bool //当天是否休息
     title:'',   
     level:'',  //难易度标识      
     levelName:'',  //难易度名称   
