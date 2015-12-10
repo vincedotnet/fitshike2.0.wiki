@@ -94,6 +94,7 @@
 ```
 {  // BLOCK courseTiny
     id:'',
+    isRest: //当天是否休息
     title:'',   
     level:'',  //难易度标识      
     bigGoal:'',     //课程分类标识
@@ -109,6 +110,7 @@
 ```
 {  // BLOCK courseBrief
     id:'',
+    isRest: //当天是否休息
     title:'',   
     level:'',  //难易度标识      
     levelName:'',  //难易度名称   
@@ -148,7 +150,6 @@
 
 ```
 {  // BLOCK schItemBrief
-  isRest: //当天是否休息，如果休息就没有courseTiny返回。
   courseTiny:{} //block courseTiny
   stageId:str  //训练计划的关卡ID
   played:int  //=0未完成；=1完成过
