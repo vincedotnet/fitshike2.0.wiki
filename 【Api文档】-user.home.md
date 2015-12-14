@@ -39,7 +39,8 @@ courses : [ //课程列表数组，按日期顺序排序 (凡是注明【新版�
   {
     date:int //【新版】日期
     stageId:str //【新版】训练计划关卡ID    
-    played:int //【新版】=1为完成过；=0未完成过   
+    played:int //【新版】=1为完成过；=0未完成过
+    restRecommendCourse:{Block courseTiny} //休息日推荐课程。只有当isRest=true的时候才会出现.
 
     id:'',
     isRest:bool //当天是否休息
