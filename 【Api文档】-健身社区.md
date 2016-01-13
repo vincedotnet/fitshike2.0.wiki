@@ -69,3 +69,36 @@ activityId: （可选）没有orderId就传活动Id
 ```
 activityOrderDetail: {Block:activityOrderDetail}
 ```
+
+## 1.4 activity.consume 核销用户订单 ##
+
+### 请求url： ###
+
+`/activity/consume`
+
+### 传参： ###
+```
+token: 订单token
+```
+
+### 返回值： ###
+```
+activityBrief: {Block:activityBrief}
+```
+
+
+## 1.5 activity.user “我的活动”列表 ##
+
+### 请求url： ###
+
+`/activity/user`
+
+### 传参： ###
+无
+
+### 返回值： ###
+```
+activities : [
+  {Block:activityTiny}
+]
+```
