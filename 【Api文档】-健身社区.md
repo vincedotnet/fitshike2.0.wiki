@@ -51,3 +51,21 @@ phone: 电话(注意电话如果有默认值并且用户没改就不要上传了
 ```
 activityBrief: {Block:activityBrief}
 ```
+
+
+## 1.3 activity.order.detail 用户订单数据 ##
+
+### 请求url： ###
+
+`/activity/order/detail`
+
+### 传参： ###
+```
+orderId: (可选)
+activityId: （可选）没有orderId就传活动Id
+```
+
+### 返回值： ###
+```
+activityOrderDetail: {Block:activityOrderDetail}
+```
