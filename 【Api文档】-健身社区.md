@@ -15,19 +15,18 @@ activities : [
 ]
 ```
 
-## 1.0 activity.lists 活动列表 ##
+## 1.1 activity.view 活动详细页 ##
 
 
 ### 请求url： ###
 
-`/activity/lists`
+`/activity/view`
 
 ### 传参： ###
-无
+id:活动id
 
 ### 返回值： ###
 ```
-activities : [
-  {Block:activityTiny}
-]
+activityBrief: {Block:activityBrief}
+activityUser: {Block:activityUser} //用户登录之后才返回对象，否则返回空数组
 ```
