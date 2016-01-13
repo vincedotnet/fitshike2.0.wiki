@@ -324,3 +324,43 @@
     likedUsers :[userTiny,...], //点赞用户列表
 }
 ```
+
+
+```
+{  // Block activityTiny
+    id : str ,//活动id
+    name: str,//活动标题
+    intro: str, //活动一句话简介
+    startTime: int, //活动开始时间
+    endTime: int, //活动结束时间
+    communityName: str, //小区名
+    longitude: //经度
+    latitude: //纬度
+    coverSmallUrl: str, //小图url
+    ended: boolean, //活动是否结束
+    orderStatus: str, //用户的订单状态:'none'=没报名（或者用户没登录）; 'newly'=已经报名; 'consumed'=已经核销（签到）
+}
+```
+
+```
+{  // Block activityBrief extends BLOCK activityTiny
+
+    coverBigUrl: str, //大图url
+}
+```
+
+```
+{  // Block activityUser
+    id: str ,//用户id
+    phone: str ,//最近一次输入的手机号码
+    name: str,//最近一次输入的姓名
+}
+```
+
+```
+{  // Block activityOrderDetail
+    id: str ,//订单id
+    activityBrief: {Block: activityBrief}
+    token: str, //生成二维码用的token
+}
+```
