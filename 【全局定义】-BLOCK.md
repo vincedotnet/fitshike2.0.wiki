@@ -364,3 +364,25 @@
     token: str, //生成二维码用的token
 }
 ```
+
+```
+{  // BLOCK somatotypeBrief
+    id:str  //体型id
+    title:str //体型名称
+    coverSmallUrl:str //体型未选中时候的图片相对地址
+    coverSmall2Url:str //体型选中后的图片相对地址
+    intro:str //体型介绍
+
+}
+```
+
+```
+{  // BLOCK courseWithScheduleDetail
+    playId:str  //阶段视频播放的id
+    isEnded:boolean//视频是否播放完成
+    courseBrief//参照 courseBrief
+    userBrief//参照userBrief
+    targets// 课后训练的数据。
+
+}
+```
