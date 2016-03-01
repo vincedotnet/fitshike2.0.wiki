@@ -18,7 +18,7 @@ somatotype:[
 ],
 
 lastTargets:[
-	//用户之前填写的体型数据和照片
+	//用户之前填写的体型数据和照片，参考下面的api
 ]
 ```
 
@@ -54,10 +54,6 @@ targets[shankcircum],//小腿围(cm) 1-100
 targets[zuozijinglilashen],//坐姿静力拉伸(cm) -50~50
 targets[pushups60s],//一分钟仰卧起坐 1-220
 targets[crunch60s]，//一分钟俯卧撑 1-420
-
-身体指数的计算公式
-BMI = 体重（kg）/身高^2(m)
-WHR = 腰围（cm）/臀围（cm）
 
 ```
 
