@@ -13,7 +13,7 @@
 ### 返回值： ###
 ```
 somatotype:[
-	//参照 Block_Somatotype,
+	//参照 somatotypeBrief
 	...
 ],
 
@@ -104,7 +104,7 @@ expectation:str, //期望获得的体型
 ```
 userBrief ：//参照block userBrief
 needStartNextSchedule : boolean //如果当前阶段已经完成会有这个值返回
-course:[],//参考Block withScheduleDetail
+course:[],//参考Block courseWithScheduleDetail
 videoUrlList:{
     oss:{
         'high':'',//高清视频播放地址（相对地址）
