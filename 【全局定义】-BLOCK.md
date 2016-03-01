@@ -369,6 +369,7 @@
 {  // BLOCK somatotypeBrief
     id:str  //体型id
     title:str //体型名称
+    order:int //显示顺序
     coverSmallUrl:str //体型未选中时候的图片相对地址
     coverSmall2Url:str //体型选中后的图片相对地址
     intro:str //体型介绍
