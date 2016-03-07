@@ -219,6 +219,25 @@ playId : time //
 ### 传参： ###
 ```
 targets :[] //这个是填写的课后训练的数据（具体值未确定，可以先不传递。只在本地校验）
+targets[basketball] //篮球
+targets[badminton] //羽毛球
+targets[tennis] //网球
+targets[soccer] //足球
+targets[pingpong] //乒乓球
+targets[squash] //壁球
+============
+targets[lightrun30min] //30分钟慢跑
+targets[hike30min] //30分钟徒步
+targets[cycle40min] //40分钟自行车
+targets[briskwalk] //快步走
+=============
+targets[taichi] //太极
+targets[skiprope20min] //20分钟跳绳
+targets[jogandjumping30min] //30分钟原地跑及开合跳
+=============
+targets[dancing] //跳舞
+targets[boxing] //拳击
+targets[circuittraining] //循环训练
 ```
 
 
