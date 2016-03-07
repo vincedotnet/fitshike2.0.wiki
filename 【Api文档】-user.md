@@ -28,6 +28,8 @@ canChangePwd :boolean  //是否可以修改密码
 ```
 上传头像key：avatar，  如果是用base64形式需要添加后缀，参看上传照片的规则。
 phone: //可选。电话。前端校验一下格式
+gender: //性别(可选) female,male
+year: int //年龄(可选)
 ```
 
 ### 返回值： ###
