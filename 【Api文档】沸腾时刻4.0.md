@@ -14,6 +14,7 @@
 
 ### 返回值： ###
 ```
+hasChosen: boolean //是否已经选择过体型了
 somatotype:[
 	//参照 somatotypeBrief
 	...
